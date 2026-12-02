@@ -6,617 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:MISO Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:MISO Ballot Box (MBB) Workshop - October 27, 2026
-CLASS:PUBLIC
-CREATED:20261130T184145Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/fb9212d1a92c4baaa2faceed029af437.aspx
-DTSTART:20261027T140000Z
-DTEND:20261027T150000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:09b36abc-c4e6-41b4-88eb-4b2061a9c34e
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:OMS Board of Directors - October 27, 2026
-CLASS:PUBLIC
-CREATED:20261130T184145Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/a558f9e58c8b4e6c9e252c182d994267.aspx
-DTSTART:20261027T143000Z
-DTEND:20261027T154500Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:5846331c-c66d-4cad-8674-d30a893df6ff
-LOCATION:Other 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Loss of Load Expectation Working Group (LOLEWG) - October 28, 2026
-CLASS:PUBLIC
-CREATED:20261130T184145Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/94cf62dacb4143f0a619e1bcacd505ec.aspx
-DTSTART:20261028T140000Z
-DTEND:20261028T160000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:d1fcbc3f-01f5-47d3-97e7-6e5221479695
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Winter Readiness Workshop - October 28, 2026
-CLASS:PUBLIC
-CREATED:20261130T184145Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/a43036b22a5640c395e4809ae43c26d3.aspx
-DTSTART:20261028T180000Z
-DTEND:20261028T200000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:801169aa-b433-48c2-9615-bd0ba6633c48
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Large Load Working Group (LLWG) - October 29, 2026
-CLASS:PUBLIC
-CREATED:20261130T184145Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/2a6cfafe66f04025a46557d8c7480ba4.aspx
-DTSTART:20261029T133000Z
-DTEND:20261029T210000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:afab24a2-0faf-426d-9708-b259a7b6ff03
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Large Load Workshop - October 29, 2026
-CLASS:PUBLIC
-CREATED:20261130T184145Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/0673af734fd34bb3b999cb36ce7726f6.aspx
-DTSTART:20261029T140000Z
-DTEND:20261029T170000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:230a9a3a-b1a8-4057-b10e-57044bf88806
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Formula Rate Protocols - Annual Regional Cost Sharing Meeting - October 30, 2026
-CLASS:PUBLIC
-CREATED:20261130T184145Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/bbc2513e5898415db6d683474afcc586.aspx
-DTSTART:20261030T140000Z
-DTEND:20261030T160000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:1e950e09-e875-4f70-b156-8574bca84b22
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:MISO-SPP IPSAC - October 30, 2026
-CLASS:PUBLIC
-CREATED:20261130T184146Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/b56d29f1cdbb4c6b8d9e589b17a18110.aspx
-DTSTART:20261030T180000Z
-DTEND:20261030T200000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:647588fb-782b-4b1f-a5ef-952a44d50ea9
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Commercially Significant Voltage and Local Reliability (CSVLR) Closed - November 2, 2026
-CLASS:PUBLIC
-CREATED:20261130T184146Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/5eeca87ef82d4d16ba69b3298730f982.aspx
-DTSTART:20261102T150000Z
-DTEND:20261102T160000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:30288eed-5628-44de-b13e-1ab1981d9a30
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Planning Advisory Committee (PAC) Special Meeting for MTEP - November 2, 2026
-CLASS:PUBLIC
-CREATED:20261130T184146Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/9f907ed2bf1d4c15919a5f2383f74871.aspx
-DTSTART:20261102T190000Z
-DTEND:20261102T200000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:c4dec7f4-3c9d-43ff-8e7c-7f689af776ac
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Balancing Authority Committee (BAC) - November 3, 2026
-CLASS:PUBLIC
-CREATED:20261130T184146Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/914d3d10c11841bea3e00a257439d76a.aspx
-DTSTART:20261103T150000Z
-DTEND:20261103T170000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:50ca3465-c057-4d03-86a1-8fc82fca0dbb
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Expedited Project Review Technical Study Task Force (EPR-TSTF) - November 3, 2026
-CLASS:PUBLIC
-CREATED:20261130T184147Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/1e5a65d3067a4905940ad8cdc2c85477.aspx
-DTSTART:20261103T180000Z
-DTEND:20261103T190000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:942cdbf6-7f0a-4071-aa6a-66d4a1db3dae
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:MISO Ballot Box (MBB) Workshop - November 4, 2026
-CLASS:PUBLIC
-CREATED:20261130T184147Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/612aaab4ebe142f8b69719d5e1bd9761.aspx
-DTSTART:20261104T150000Z
-DTEND:20261104T160000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:4e82c901-8271-461f-9b52-2e540f775c6b
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Operations Training User Group (OTUG) - November 4, 2026
-CLASS:PUBLIC
-CREATED:20261130T184147Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/3cfc4c45125e439d9ebe292ff1ebd6c1.aspx
-DTSTART:20261104T190000Z
-DTEND:20261104T210000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:1251db1c-b9a3-4551-828f-d3702cfd3219
-LOCATION:No meeting space available
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Reliable Operations Working Group (ROWG-Closed) - November 5, 2026
-CLASS:PUBLIC
-CREATED:20261130T184147Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/7454b1a8e2214b3d97bf9dad1edcb462.aspx
-DTSTART:20261105T180000Z
-DTEND:20261105T210000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:91ae5341-ebe4-456b-8bd6-34e8b12fec7c
-LOCATION:Conference Call Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:OMS Special Closed Executive Committee - November 6, 2026
-CLASS:PUBLIC
-CREATED:20261130T184147Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/406ce0b861e64ec49319c1e2a22cc4c9.aspx
-DTSTART:20261106T173000Z
-DTEND:20261106T183000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:06470a79-c58c-4846-894f-df0e2b6ff2b8
-LOCATION:Other 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:MISO Ballot Box (MBB) Workshop - November 9, 2026
-CLASS:PUBLIC
-CREATED:20261130T184147Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/56dee4f9f4444f9eb2f44766912d5648.aspx
-DTSTART:20261109T150000Z
-DTEND:20261109T160000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:20b17779-c8eb-482d-99a0-8cd36e90509b
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:OMS Board of Directors - November 9, 2026
-CLASS:PUBLIC
-CREATED:20261130T184147Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/cb6a1d64a10449b88004f3239819623c.aspx
-DTSTART:20261109T160000Z
-DTEND:20261109T170000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:ed78f34a-9ba0-4ede-8296-e104f0579757
-LOCATION:Other 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Market Subcommittee (MSC) - November 10, 2026
-CLASS:PUBLIC
-CREATED:20261130T184148Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/92f212d3775d4fe49646f6d3570419b6.aspx
-DTSTART:20261110T150000Z
-DTEND:20261110T210000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:43858842-e909-4156-93e4-db5908db42fb
-LOCATION:Carmel, IN 
- - Room Catlin A & B
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Markets Committee of the Board of Directors - November 10, 2026
-CLASS:PUBLIC
-CREATED:20261130T184148Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/00bb690d4ea947eaa5014aa55150e026.aspx
-DTSTART:20261110T203000Z
-DTEND:20261110T213000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:2d852ccb-489e-447e-9000-f55b37b0cd5f
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Resource Adequacy Subcommittee (RASC) - November 11, 2026
-CLASS:PUBLIC
-CREATED:20261130T184148Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/6e93b1335889456fb10751d2a8a0dec7.aspx
-DTSTART:20261111T150000Z
-DTEND:20261111T201500Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:2ac7c6bd-b2ba-432e-b1bb-56b9f3c81b18
-LOCATION:Carmel, IN 
- - Room Catlin A & B
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:System Planning Committee of the Board of Directors - November 12, 2026
-CLASS:PUBLIC
-CREATED:20261130T184148Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/9e67f262cf0f42fe842c9b871b44eef7.aspx
-DTSTART:20261112T150000Z
-DTEND:20261112T163000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:8d3d2feb-7fee-47ae-8d21-bb6ffd406ada
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Reliability Subcommittee (RSC) - November 12, 2026
-CLASS:PUBLIC
-CREATED:20261130T184149Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/4089117e48eb4ae9912383b25498236b.aspx
-DTSTART:20261112T180000Z
-DTEND:20261112T215000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:02d5ac4d-329d-436b-ac79-be201735a856
-LOCATION:Carmel, IN 
- - Room Catlin A & B
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Planning Compliance Agreement Task Team (PCATT-Closed) - November 13, 2026
-CLASS:PUBLIC
-CREATED:20261130T184149Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/ef7e7c7537264063b7459c107f8cce01.aspx
-DTSTART:20261113T150000Z
-DTEND:20261113T170000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:dd30dac9-48b2-4407-918c-b3b200a73eb2
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Settlements User Group (SUG) - November 16, 2026
-CLASS:PUBLIC
-CREATED:20261130T184149Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/85f426d0b4e140979be437a03fa22c9e.aspx
-DTSTART:20261116T153000Z
-DTEND:20261116T170000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:8c7b4048-3c47-4655-9943-1f002a8a5dab
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Large Load Working Group (LLWG) - November 16, 2026
-CLASS:PUBLIC
-CREATED:20261130T184149Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/3c4414e9988149b68fdbdd5e1955159d.aspx
-DTSTART:20261116T160000Z
-DTEND:20261116T210000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:7e6d5be9-35d2-42a1-8370-572ea4b24da3
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:MISO-PJM JCM - November 17, 2026
-CLASS:PUBLIC
-CREATED:20261130T184149Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/0448afb16e2f4c63847b8b2b6dc0a797.aspx
-DTSTART:20261117T140000Z
-DTEND:20261117T170000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:667ed002-d13f-4dfa-b86c-7abcc3a575fb
-LOCATION:Conference Call/WebEx Only 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Operational Planning Studies User Group (OPSUG) - November 17, 2026
-CLASS:PUBLIC
-CREATED:20261130T184149Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/2468a2febe584b468a4212301448931d.aspx
-DTSTART:20261117T150000Z
-DTEND:20261117T180000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:735afcac-8041-4b91-b6f3-fba44e391b2b
-LOCATION:Other 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Regional Expansion Criteria and Benefits Working Group (RECBWG) - November 17, 2026
-CLASS:PUBLIC
-CREATED:20261130T184149Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/3b4d1010576642829e976072dbd77f32.aspx
-DTSTART:20261117T180000Z
-DTEND:20261117T210000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:b48f575b-149c-4bf2-b011-05db06086369
-LOCATION:Other 
- - Room Other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Planning Advisory Committee (PAC) - November 18, 2026
-CLASS:PUBLIC
-CREATED:20261130T184150Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/8d3ad7c176fe490ab7d124674f393a08.aspx
-DTSTART:20261118T150000Z
-DTEND:20261118T170000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:a665bd8c-caae-4d4e-b9bf-6234eb5e759c
-LOCATION:Carmel, IN 
- - Room Catlin A & B
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Audit and Finance Committee of the Board of Directors - November 19, 2026
-CLASS:PUBLIC
-CREATED:20261130T184150Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/cd88dfa38585446f92dee22b56135437.aspx
-DTSTART:20261119T150000Z
-DTEND:20261119T170000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:2113f4a3-d2f5-48b6-a1e5-b71cdbdc2402
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Meter Data Management Workshop - November 19, 2026
-CLASS:PUBLIC
-CREATED:20261130T184150Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/77914d4b361940ed8ffed4d0f0b2cdf5.aspx
-DTSTART:20261119T150000Z
-DTEND:20261119T160000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:447b8178-0293-40fb-a325-a6195819c48a
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Technology Committee of the Board of Directors - November 19, 2026
-CLASS:PUBLIC
-CREATED:20261130T184150Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/a6e36060958641999cd7f703360a40f8.aspx
-DTSTART:20261119T180000Z
-DTEND:20261119T200000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:95557f2d-33a9-4fab-867f-71e59cfdaad6
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:OMS Executive Committee - November 19, 2026
-CLASS:PUBLIC
-CREATED:20261130T184151Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/2436bcabc2404268bbf4b12007b6bd0d.aspx
-DTSTART:20261119T190000Z
-DTEND:20261119T210000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:9f0afa3b-6f59-4087-b648-16d62055bd23
-LOCATION:Other 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Corporate Governance and Strategic Planning Committee of the Board of Directors - November 19, 2026
-CLASS:PUBLIC
-CREATED:20261130T184151Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/87dab20696ee4cbd9fe04b382872c5da.aspx
-DTSTART:20261119T203000Z
-DTEND:20261119T220000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:e0211cda-5590-43ac-9adc-7b8e9daab1b6
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:FERC Order 881 Coordination with Impacted Members Workshop Closed - November 20, 2026
-CLASS:PUBLIC
-CREATED:20261130T184151Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/85a9cbccb9ff4aa685dfb1a6697c6cff.aspx
-DTSTART:20261120T150000Z
-DTEND:20261120T163000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:974c8723-4cf7-47bf-81f0-d3c86199dead
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY;LANGUAGE=en-us:Steering Committee (SC) - November 24, 2026
-CLASS:PUBLIC
-CREATED:20261130T184151Z
-DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/6313260c0ce1406eb28753abccb6fd79.aspx
-DTSTART:20261124T150000Z
-DTEND:20261124T161000Z
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-UID:a5435485-f877-456a-a5bb-40592f9d9ff1
-LOCATION:Conference Call/WebEx Only 
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:MISO Holiday - Offices Closed
 CLASS:PUBLIC
-CREATED:20261130T184151Z
+CREATED:20261202T013629Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/34d4766589d443eeaf5fd3bc8d071a39.aspx
 DTSTART:20261126T130000Z
 DTEND:20261126T220000Z
@@ -626,14 +18,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:27f39765-2e73-4432-b31d-5d5725fbcc3a
+UID:f4cd610b-9e18-46da-919b-099c149f92e8
 LOCATION:Other 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:MISO Holiday - Offices Closed
 CLASS:PUBLIC
-CREATED:20261130T184151Z
+CREATED:20261202T013629Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/b6068583b4264c9c92771b4a2cbe3fbf.aspx
 DTSTART:20261127T130000Z
 DTEND:20261127T220000Z
@@ -643,14 +35,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:cdc5d68c-f77d-46da-9929-23219e20d1d7
+UID:1381871a-c262-4465-a333-55aa5f248f37
 LOCATION:Other 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Annual Entergy Regional State Committee (ERSC) Directors - November 30, 2026
 CLASS:PUBLIC
-CREATED:20261130T184151Z
+CREATED:20261202T013629Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/f8bf2d93242747248cc1a8b12c69ae37.aspx
 DTSTART:20261130T190000Z
 DTEND:20261130T210000Z
@@ -660,14 +52,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:11a18bfd-04a0-45e0-8dfd-c86c88b64e85
+UID:5412b720-61c5-4e73-90b7-2a9199f3bcd0
 LOCATION:Other 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Markets Committee of the Board of Directors - December 1, 2026
 CLASS:PUBLIC
-CREATED:20261130T184152Z
+CREATED:20261202T013629Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/32c5a6804a234c3db571ad7286969451.aspx
 DTSTART:20261201T140000Z
 DTEND:20261201T160000Z
@@ -677,13 +69,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:bc8e6e5f-cfc7-4bf2-963f-9bde9b4f9001
+UID:885a8933-c258-4122-b5e8-1c61a96b9560
 LOCATION:Other 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Locational Enrollment Service (LES) for Load Modifying Resources Workshop - December 1, 2026
 CLASS:PUBLIC
-CREATED:20261130T184152Z
+CREATED:20261202T013630Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/a023338c97be49cda7de228e7f8717f5.aspx
 DTSTART:20261201T150000Z
 DTEND:20261201T160000Z
@@ -693,13 +85,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:89071ef4-c3b5-4776-b6be-cce953b7fbc7
+UID:1c3e820e-c552-4769-8f94-db25a7329887
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:System Planning Committee of the Board of Directors - December 1, 2026
 CLASS:PUBLIC
-CREATED:20261130T184152Z
+CREATED:20261202T013630Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/f994bedf6b3b44b3946a233eda0e6c8a.aspx
 DTSTART:20261201T173000Z
 DTEND:20261201T190000Z
@@ -709,13 +101,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:63a8e3b4-0356-4781-8f33-32b823723d39
+UID:52026b23-e3f6-4526-82a4-4705a0ed550d
 LOCATION:Other 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Human Resources Committee of the Board of Directors - December 1, 2026
 CLASS:PUBLIC
-CREATED:20261130T184152Z
+CREATED:20261202T013630Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/12bdcd12040b4de7a6f8b2350e605123.aspx
 DTSTART:20261201T193000Z
 DTEND:20261201T213000Z
@@ -725,13 +117,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:b9532a2f-b5cf-427b-b380-92cdb9e5003a
+UID:ebea005e-e402-4de8-a787-8061a6de21ce
 LOCATION:Other 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Advisory Committee (AC) - December 2, 2026
 CLASS:PUBLIC
-CREATED:20261130T184153Z
+CREATED:20261202T013630Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/b2cd8a26c6154f978808b2a6384c2b5c.aspx
 DTSTART:20261202T143000Z
 DTEND:20261202T212500Z
@@ -741,13 +133,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:f396e797-9087-4f05-91d8-36555ca5d388
+UID:a42983d2-123d-4abe-a630-d125415104f4
 LOCATION:Other 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Board of Directors: Open Session (BOD) – December 3, 2026
 CLASS:PUBLIC
-CREATED:20261130T184153Z
+CREATED:20261202T013630Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/778aafc3e37e42c2b8084fb0682f9701.aspx
 DTSTART:20261203T133000Z
 DTEND:20261203T150000Z
@@ -757,13 +149,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:dbc92f89-d9ed-4b34-a1fc-471274287255
+UID:559d7142-351a-45bc-b4d7-063c6ab38294
 LOCATION:Other 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Transmission Owners Compliance Task Team (TOCTT) - December 4, 2026
 CLASS:PUBLIC
-CREATED:20261130T184153Z
+CREATED:20261202T013630Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/86b6eb6da043455da187424ada450823.aspx
 DTSTART:20261204T150000Z
 DTEND:20261204T170000Z
@@ -773,13 +165,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:053356b9-df18-4ef0-b548-a0a3a047c09f
+UID:aa833ecd-c20e-4951-91cc-c1b3364aae11
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:MISO-PJM IPSAC - December 4, 2026
 CLASS:PUBLIC
-CREATED:20261130T184153Z
+CREATED:20261202T013631Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/a7eb6d022eae41ee90f59d67740fffd2.aspx
 DTSTART:20261204T180000Z
 DTEND:20261204T200000Z
@@ -789,14 +181,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:d2d6a808-d59c-4857-929e-f6a868a8cfdb
+UID:d0ea66a2-069c-4715-8f42-11f663fe603b
 LOCATION:Conference Call/WebEx Only 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:MISO Ballot Box (MBB) Workshop - December 7, 2026
 CLASS:PUBLIC
-CREATED:20261130T184153Z
+CREATED:20261202T013631Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/5264697fcf5747e089a0668051eb26b0.aspx
 DTSTART:20261207T150000Z
 DTEND:20261207T160000Z
@@ -806,14 +198,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:16e38fb7-bfa3-4253-bc70-e306a19ec7d9
+UID:9e1ffa64-6585-4b27-8def-fb1547ed5d94
 LOCATION:Conference Call/WebEx Only 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Modeling Users Group (MUG) - December 7, 2026
 CLASS:PUBLIC
-CREATED:20261130T184153Z
+CREATED:20261202T013631Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/3726f307bc94445d90bcae37d92f1bc2.aspx
 DTSTART:20261207T190000Z
 DTEND:20261207T210000Z
@@ -823,13 +215,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:8fd00ccc-757a-41ab-9852-5b7d6ba3de2a
+UID:d6d37a45-286e-4573-8d6c-c050908fa41f
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Interconnection Process Working Group (IPWG) - December 8, 2026
 CLASS:PUBLIC
-CREATED:20261130T184154Z
+CREATED:20261202T013631Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/1c61f7282b184f82bccec7caa615eada.aspx
 DTSTART:20261208T150000Z
 DTEND:20261208T210000Z
@@ -839,13 +231,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:c5678bd9-b036-4992-987a-d4da026d623b
+UID:da4f34b6-b4a1-4401-a25e-04f5a7948d2c
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Expedited Project Review Technical Study Task Force (EPR-TSTF) - December 8, 2026
 CLASS:PUBLIC
-CREATED:20261130T184154Z
+CREATED:20261202T013632Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/8311051659a9455eadb8f7be19ace50a.aspx
 DTSTART:20261208T180000Z
 DTEND:20261208T190000Z
@@ -855,13 +247,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:987c8069-f4b1-40d6-96a5-d5f049163f5f
+UID:0f94e775-170b-457e-82dd-809a2c382445
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Planning Subcommittee (PSC) - December 9, 2026
 CLASS:PUBLIC
-CREATED:20261130T184154Z
+CREATED:20261202T013632Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/280ad3c694614291a0ecc5ea8dce9fd8.aspx
 DTSTART:20261209T150000Z
 DTEND:20261209T210000Z
@@ -871,13 +263,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:c21d0fdc-26d8-4133-9f2d-ab3f118db2c6
+UID:3847be97-8c1b-4dc6-96b5-e8dea9ecfbb2
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:OMS Board of Directors - December 10, 2026
 CLASS:PUBLIC
-CREATED:20261130T184154Z
+CREATED:20261202T013632Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/7eb42359a6c64324bbdcb92f56cb2b42.aspx
 DTSTART:20261210T190000Z
 DTEND:20261210T210000Z
@@ -887,13 +279,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:1ce49a4d-4ea5-48d4-8af4-366db499813c
+UID:e9ef9f8b-de13-4ab9-b399-39b631de0c16
 LOCATION:Other 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Planning Compliance Agreement Task Team (PCATT-Closed) - December 11, 2026
 CLASS:PUBLIC
-CREATED:20261130T184154Z
+CREATED:20261202T013632Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/a38cdfbf0db74d3db641ed7b3a024fd7.aspx
 DTSTART:20261211T150000Z
 DTEND:20261211T170000Z
@@ -903,13 +295,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:e51a28d5-49ac-440a-aa7d-2bb1136f9643
+UID:c6c14538-c7be-40d6-82da-6c85d8dd1fa2
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Large Load Working Group (LLWG) - December 15, 2026
 CLASS:PUBLIC
-CREATED:20261130T184155Z
+CREATED:20261202T013632Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/6f7a8a2e3b724e7490b526ced9523653.aspx
 DTSTART:20261215T150000Z
 DTEND:20261215T150100Z
@@ -919,13 +311,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:de603afa-4b21-4012-835a-b9e949e6e0cc
+UID:c9936384-7c72-4a12-9b88-4a51b1fbb318
 LOCATION:Other 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:OMS Executive Committee - December 17, 2026
 CLASS:PUBLIC
-CREATED:20261130T184155Z
+CREATED:20261202T013632Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/0915de9a6eb54e31be1e7f186a6a84a2.aspx
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
@@ -935,13 +327,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:49938f46-b627-411f-84d2-9dc129ec96e5
+UID:69069b8f-e8d9-40be-b37d-1fa190a09286
 LOCATION:Other 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:FERC Order 881 Coordination with Impacted Members Workshop Closed - December 18, 2026
 CLASS:PUBLIC
-CREATED:20261130T184155Z
+CREATED:20261202T013633Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/6f4bbcfa3d56457e958d16316473f183.aspx
 DTSTART:20261218T150000Z
 DTEND:20261218T163000Z
@@ -951,13 +343,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:e6dc76c9-d893-44da-8345-202caf239ae6
+UID:01131bba-722c-4ab6-8e7e-6693ff620a9e
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:MISO Holiday - Offices Closed
 CLASS:PUBLIC
-CREATED:20261130T184155Z
+CREATED:20261202T013633Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/e074771e05e9421c8e4641bc96bbda76.aspx
 DTSTART:20261224T130000Z
 DTEND:20261224T220000Z
@@ -967,14 +359,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:7f3c2479-35b0-4759-a32f-ae049f23ca43
+UID:4e7fc1dd-de6e-4136-8930-823455d1d830
 LOCATION:Other 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:MISO Holiday - Offices Closed
 CLASS:PUBLIC
-CREATED:20261130T184155Z
+CREATED:20261202T013633Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/cb8db65032a94ed789600fe038f497fe.aspx
 DTSTART:20261225T130000Z
 DTEND:20261225T220000Z
@@ -984,14 +376,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:0522855e-b2eb-41b6-8ca2-db95538a2105
+UID:f9a68f2d-5582-4845-b6ba-70b9b1304ab0
 LOCATION:Other 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:MISO Holiday - Office Closed
 CLASS:PUBLIC
-CREATED:20261130T184156Z
+CREATED:20261202T013633Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/d7e19a2fa692422286eac429904bdff4.aspx
 DTSTART:20270101T060000Z
 DTEND:20270102T045900Z
@@ -1001,14 +393,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:65b746e4-9088-49d6-b369-c1363fdfc5ed
+UID:3ae988cd-56da-4518-b581-f5dc261ca406
 LOCATION:Carmel, IN 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Stakeholder Governance Working Group (SGWG) - January 4, 2027
 CLASS:PUBLIC
-CREATED:20261130T184156Z
+CREATED:20261202T013633Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/30d29804b68f4c7290f904c5d9cc0c86.aspx
 DTSTART:20270104T150000Z
 DTEND:20270104T170000Z
@@ -1018,13 +410,29 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:7e3d80d9-4d29-4af7-b930-e2848c5c9261
+UID:8f8a7509-0ee3-454a-84d1-ef3038cb2024
+LOCATION:Conference Call/WebEx Only 
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:2027 Annual ARR Registration Workshop - January 5, 2027
+CLASS:PUBLIC
+CREATED:20261202T013634Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/0f6ea5242e3d4019984f11100fa7e8d5.aspx
+DTSTART:20270105T150000Z
+DTEND:20270105T160000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:5dcc12c8-9db9-41a7-900b-b5366d888f24
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Distributed Energy Resources Working Group (DERWG) - January 7, 2027
 CLASS:PUBLIC
-CREATED:20261130T184156Z
+CREATED:20261202T013634Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/52e577517363484b842456cda8565785.aspx
 DTSTART:20270107T150000Z
 DTEND:20270107T170000Z
@@ -1034,13 +442,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:593e309e-027a-415c-922d-993a56765c11
+UID:d35b9af5-d72f-462f-b630-ac944cf23fd3
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Planning Compliance Agreement Task Team (PCATT-Closed) - January 8, 2027
 CLASS:PUBLIC
-CREATED:20261130T184156Z
+CREATED:20261202T013634Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/fd6070dada604e72864d0901b4e70c77.aspx
 DTSTART:20270108T150000Z
 DTEND:20270108T170000Z
@@ -1050,13 +458,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:4b21e713-de3e-47a1-9150-60fd83d137b2
+UID:a3c8737d-3f68-41cb-8df4-2d622030a660
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Balancing Authority Committee (BAC) - January, 11 2027
 CLASS:PUBLIC
-CREATED:20261130T184156Z
+CREATED:20261202T013634Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/4aa55c514326442ab8c47e89b2e6340c.aspx
 DTSTART:20270111T150000Z
 DTEND:20270111T170000Z
@@ -1066,13 +474,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:5a7d2328-98d9-47c1-b879-6bc22fc14b4c
+UID:57d6bff2-073f-4111-a642-9e17a63bcfb5
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Settlements User Group (SUG) - January 11, 2027
 CLASS:PUBLIC
-CREATED:20261130T184157Z
+CREATED:20261202T013634Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/2675fe587e834987be60613008148b26.aspx
 DTSTART:20270111T153000Z
 DTEND:20270111T170000Z
@@ -1082,13 +490,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:63b51c5c-6dd2-4bae-956a-0be8c4069677
+UID:3682a8dc-0bbc-4bae-8ca1-fc10d9a467b4
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Reliability Subcommittee (RSC) - January 12, 2027
 CLASS:PUBLIC
-CREATED:20261130T184157Z
+CREATED:20261202T013635Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/38379d8cc0cc45f6abec4f6d6b4b47c5.aspx
 DTSTART:20270112T150000Z
 DTEND:20270112T210000Z
@@ -1098,14 +506,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:2125216f-b33b-467c-8968-de1844aef320
+UID:3cebf7b7-4f34-4966-a467-968d1fb128c8
 LOCATION:Carmel, IN 
  - Room Vannoy
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Expedited Project Review Technical Study Task Force (EPR-TSTF) - January 12, 2027
 CLASS:PUBLIC
-CREATED:20261130T184157Z
+CREATED:20261202T013635Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/12825b63ebee450389f8a985d4c9080b.aspx
 DTSTART:20270112T190000Z
 DTEND:20270112T200000Z
@@ -1115,14 +523,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:44cd917f-392c-48c2-9dca-370cb3895620
+UID:33c0285e-b0b5-4ca4-899c-943b64f8fbb0
 LOCATION:Conference Call/WebEx Only 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Resource Adequacy Subcommittee (RASC) - January 13, 2027
 CLASS:PUBLIC
-CREATED:20261130T184157Z
+CREATED:20261202T013635Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/dd09991ddff043e9a910da9e9adad992.aspx
 DTSTART:20270113T150000Z
 DTEND:20270113T220000Z
@@ -1132,14 +540,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:4358ddcb-5699-49ac-87f3-a3987f1c3e74
+UID:9bf61a40-7088-4c2e-bb10-213e4bb658b8
 LOCATION:Carmel, IN 
  - Room Catlin A & B
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Market Subcommittee (MSC) - January 14, 2027
 CLASS:PUBLIC
-CREATED:20261130T184157Z
+CREATED:20261202T013635Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/1f081aa6a5154d698903bcc92f00d21e.aspx
 DTSTART:20270114T150000Z
 DTEND:20270114T210000Z
@@ -1149,14 +557,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:f7799bcf-88d7-4635-aeaa-080bf3ff7289
+UID:c3b99d36-cbcc-4d5a-b34b-a85ad64441fd
 LOCATION:Carmel, IN 
  - Room Catlin A & B
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:MISO Holiday - Office Closed
 CLASS:PUBLIC
-CREATED:20261130T184158Z
+CREATED:20261202T013635Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/7c845253bfb04e5d801fe398e65aa5f8.aspx
 DTSTART:20270118T060000Z
 DTEND:20270119T045900Z
@@ -1166,14 +574,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:23e6a71f-2231-49ff-8f3e-9cb7b92538c7
+UID:75cdb867-269f-49d5-818f-bf7d957df1f4
 LOCATION:Carmel, IN 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Regional Expansion & Criteria Benefits Working Group (RECBWG) - January 19, 2027
 CLASS:PUBLIC
-CREATED:20261130T184159Z
+CREATED:20261202T013635Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/52e08368f43c4dc4b2fae0b40f8b58da.aspx
 DTSTART:20270119T180000Z
 DTEND:20270119T210000Z
@@ -1183,14 +591,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:a17b09e0-07ec-467c-ab41-38bc1413b817
+UID:7b335788-58b6-4cd0-8695-820efe4a5417
 LOCATION:Carmel, IN 
  - Room Catlin A & B
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Planning Advisory Committee (PAC) - January 20, 2027
 CLASS:PUBLIC
-CREATED:20261130T184159Z
+CREATED:20261202T013636Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/f547daf6890e46bb8bd665e526061d6c.aspx
 DTSTART:20270120T150000Z
 DTEND:20270120T210000Z
@@ -1200,14 +608,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:87fd5cc3-d2b9-45ec-92cd-f68416a91e40
+UID:08d4d88e-65b8-4dd4-b10b-0af5c662ccfe
 LOCATION:Carmel, IN 
  - Room Catlin A & B
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Large Load Working Group (LLWG) - January 21, 2027
 CLASS:PUBLIC
-CREATED:20261130T184159Z
+CREATED:20261202T013636Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/cba4b9947185492ba712e9972654ad5e.aspx
 DTSTART:20270121T150000Z
 DTEND:20270121T210000Z
@@ -1217,13 +625,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:65fc7631-9af4-411c-b09f-262a31029acd
+UID:62aee87e-df05-4998-b3d1-c95ba0a982d1
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Modeling Users Group (MUG) - January 25, 2027
 CLASS:PUBLIC
-CREATED:20261130T184159Z
+CREATED:20261202T013636Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/14d368f7262341d09fdfb9001dcea2b2.aspx
 DTSTART:20270125T190000Z
 DTEND:20270125T210000Z
@@ -1233,14 +641,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:a84858d1-b0c9-4235-9d78-e6df59a91829
+UID:b27ff7ab-3430-4b00-aec1-b258b2dfdc1b
 LOCATION:Conference Call/WebEx Only 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Interconnection Process Working Group (IPWG) - January 26, 2027
 CLASS:PUBLIC
-CREATED:20261130T184200Z
+CREATED:20261202T013636Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/733d257e27694b61bed36fd5e7e7b721.aspx
 DTSTART:20270126T150000Z
 DTEND:20270126T210000Z
@@ -1250,13 +658,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:b735ff63-557d-4c62-8ce3-39bf4a4acbc4
+UID:cf42a0c1-b3fc-4ed9-9bf2-986f609935bc
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Planning Subcommittee (PSC) - January 27, 2027
 CLASS:PUBLIC
-CREATED:20261130T184200Z
+CREATED:20261202T013637Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/6fb22a5e4b0c400ba72b007a5a2b79d5.aspx
 DTSTART:20270127T150000Z
 DTEND:20270127T210000Z
@@ -1266,14 +674,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:6b933694-d7e9-4f1c-ac0a-c5e4a3f3eb39
+UID:a3cf1e9a-3ebf-4f97-bce1-2a474b95748b
 LOCATION:Conference Call/WebEx Only 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Operational Planning Studies User Group (OPSUG) - January 28, 2027
 CLASS:PUBLIC
-CREATED:20261130T184200Z
+CREATED:20261202T013637Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/9c6183cbc5524935a98f6c4184949bae.aspx
 DTSTART:20270128T150000Z
 DTEND:20270128T180000Z
@@ -1283,13 +691,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:eb189985-399b-4263-81a7-bbad32154282
+UID:ee1d77c7-baca-469a-8b99-b9e78799a890
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Human Resources Committee of the Board of Directors - January 28, 2027
 CLASS:PUBLIC
-CREATED:20261130T184200Z
+CREATED:20261202T013637Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/845b7f989b56484a96a61906028a4e32.aspx
 DTSTART:20270128T180000Z
 DTEND:20270128T200000Z
@@ -1299,14 +707,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:f363f041-c535-45e8-a77d-738d0537040a
+UID:687c09dc-f98d-44f9-b43b-25226746b5c7
 LOCATION:Conference Call/WebEx Only 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Commercially Significant Voltage and Local Reliability (CSVLR) Closed - February 1, 2027
 CLASS:PUBLIC
-CREATED:20261130T184200Z
+CREATED:20261202T013637Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/0eaed4292a7b4d8aa01d3b7df86d15db.aspx
 DTSTART:20270201T150000Z
 DTEND:20270201T160000Z
@@ -1316,13 +724,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:d410235f-df03-4b59-b8ec-4df8c136a32c
+UID:54b1e8ea-001e-4af2-a5f2-5ef87a60823d
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Loss of Load Expectation Working Group (LOLEWG) - February 1, 2027
 CLASS:PUBLIC
-CREATED:20261130T184201Z
+CREATED:20261202T013637Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/bfb17e68902b40bfbbb75dd18526bbf1.aspx
 DTSTART:20270201T180000Z
 DTEND:20270201T210000Z
@@ -1332,13 +740,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:2acdcd98-897e-441c-8f11-487c74ab8706
+UID:b6dfdc24-5c6e-488f-bf00-c173f9a7bbaf
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Steering Committee (SC) - February 2, 2027
 CLASS:PUBLIC
-CREATED:20261130T184201Z
+CREATED:20261202T013637Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/f668d7af5c29437cadd24aab021329e7.aspx
 DTSTART:20270202T150000Z
 DTEND:20270202T180000Z
@@ -1348,13 +756,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:255d074d-0237-42a7-9e74-f95c7ccf4148
+UID:9c834524-73d0-4b65-b1cd-6c559a185320
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Expedited Project Review Technical Study Task Force (EPR-TSTF) - February 2, 2027
 CLASS:PUBLIC
-CREATED:20261130T184201Z
+CREATED:20261202T013638Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/cf6272b6947c42839b1c4b91d1ed2a63.aspx
 DTSTART:20270202T190000Z
 DTEND:20270202T200000Z
@@ -1364,14 +772,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:b852dc2c-fe38-41b9-9483-2f1943707c9f
+UID:aea3ce1d-3c97-4b5a-b1ae-b5e47212cc1b
 LOCATION:Conference Call/WebEx Only 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Advisory Committee (AC) - February 3, 2027
 CLASS:PUBLIC
-CREATED:20261130T184202Z
+CREATED:20261202T013638Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/d0ac502c9ed5472e88c6bca3611407aa.aspx
 DTSTART:20270203T150000Z
 DTEND:20270203T190000Z
@@ -1381,13 +789,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:cfef4423-5e79-4708-b439-0631ad9741ac
+UID:d5870040-abc6-4076-9639-bb7748183eae
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Operations Training User Group (OTUG) - February 3, 2027
 CLASS:PUBLIC
-CREATED:20261130T184202Z
+CREATED:20261202T013638Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/637db96dbac04c139262e225d4f6c9e4.aspx
 DTSTART:20270203T200000Z
 DTEND:20270203T220000Z
@@ -1397,14 +805,14 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:0a16bacd-0a02-4283-99a1-c6779256ef4a
+UID:c1fc38dd-f07e-4ce6-88bb-7c1eee71c0e5
 LOCATION:Conference Call/WebEx Only 
  - Room Other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Reliable Operations Working Group (ROWG-Closed) - February 4, 2027
 CLASS:PUBLIC
-CREATED:20261130T184202Z
+CREATED:20261202T013638Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/0f6b707bdb9544f9ad11b8376ff72d39.aspx
 DTSTART:20270204T180000Z
 DTEND:20270204T210000Z
@@ -1414,13 +822,13 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:67957e87-e464-4edf-8ad0-e726ce7308b5
+UID:9f0410d3-7090-4389-ab59-4be55d83cd42
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY;LANGUAGE=en-us:Planning Compliance Agreement Task Team (PCATT-Closed) - February 5, 2027
 CLASS:PUBLIC
-CREATED:20261130T184202Z
+CREATED:20261202T013639Z
 DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/a458b81acb944b1d832415e3309a14e9.aspx
 DTSTART:20270205T150000Z
 DTEND:20270205T170000Z
@@ -1430,7 +838,243 @@ TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
-UID:87b18b98-6ed6-4a0c-8347-ad8d42843529
+UID:26967365-0c0d-410b-acd4-5e5812214945
+LOCATION:Conference Call/WebEx Only 
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Central Subregional Planning Meeting (CSPM) - February 9, 2027
+CLASS:PUBLIC
+CREATED:20261202T013639Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/eeff68d4b43a4081b28b962e859e3cb5.aspx
+DTSTART:20270209T150000Z
+DTEND:20270209T170000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:ad89e6c7-b442-4918-947d-cdd7bb5d8c58
+LOCATION:Conference Call/WebEx Only 
+ - Room Other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:East Subregional Planning Meeting (ESPM) - February 9, 2027
+CLASS:PUBLIC
+CREATED:20261202T013639Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/906531b50bdb4bb5828d9c5dd44b81e2.aspx
+DTSTART:20270209T190000Z
+DTEND:20270209T210000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:a46b0e46-1776-43ba-8f17-19cbfafb9194
+LOCATION:Conference Call/WebEx Only 
+ - Room Other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:West Subregional Planning Meeting (WSPM) - February 10, 2027
+CLASS:PUBLIC
+CREATED:20261202T013639Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/f2725b521c124880ba99a7a8a50570e9.aspx
+DTSTART:20270210T150000Z
+DTEND:20270210T170000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:0d8d95b4-783e-4abb-8ede-a80e05a30801
+LOCATION:Conference Call/WebEx Only 
+ - Room Other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:South Subregional Planning Meeting (SSPM) - February 10, 2027
+CLASS:PUBLIC
+CREATED:20261202T013639Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/3b9229d9a81e426fb68ddd15a02f8e9c.aspx
+DTSTART:20270210T190000Z
+DTEND:20270210T210000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:daf7d7e6-0f2b-4f14-88dc-6627db79d04d
+LOCATION:Conference Call/WebEx Only 
+ - Room Other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Transmission Owners Compliance Task Team (TOCTT-Closed) - February 12, 2027
+CLASS:PUBLIC
+CREATED:20261202T013639Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/74f0cbdfac2e451d96877a69f17aa55f.aspx
+DTSTART:20270212T150000Z
+DTEND:20270212T170000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:052dbc5d-a504-414e-aa76-0b37a9952255
+LOCATION:Conference Call/WebEx Only 
+ - Room Other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:MISO Holiday - Office Closed
+CLASS:PUBLIC
+CREATED:20261202T013639Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/ddde2523f96e48609c109bc4253c08aa.aspx
+DTSTART:20270215T060000Z
+DTEND:20270216T045900Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:c321c2ab-2e91-4444-ac36-b990aa9afa1f
+LOCATION:Carmel, IN 
+ - Room Other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Reliability Subcommittee (RSC) - February 16, 2027
+CLASS:PUBLIC
+CREATED:20261202T013639Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/7d40ccc291c54446b52b1e13f86ad0a4.aspx
+DTSTART:20270216T150000Z
+DTEND:20270216T210000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:0037ae82-7a8c-4ea5-af97-8ac3bc398a75
+LOCATION:Carmel, IN 
+ - Room Catlin A & B
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Resource Adequacy Subcommittee (RASC) - February 17, 2027
+CLASS:PUBLIC
+CREATED:20261202T013640Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/faea2393b7f6437c9001ea07dcc087b4.aspx
+DTSTART:20270217T150000Z
+DTEND:20270217T220000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:90446609-a264-4238-9f05-9f3c000a5c6a
+LOCATION:Carmel, IN 
+ - Room Catlin A & B
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Market Subcommittee (MSC) - February 18, 2027
+CLASS:PUBLIC
+CREATED:20261202T013640Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/5a552a4c660f4ea5a51b802adbd6401b.aspx
+DTSTART:20270218T150000Z
+DTEND:20270218T210000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:624d5990-3c60-42d1-9428-f50822c2ccef
+LOCATION:Carmel, IN 
+ - Room Catlin A & B
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Regional Expansion & Criteria Benefits Working Group (RECBWG) - February 23, 2027
+CLASS:PUBLIC
+CREATED:20261202T013640Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/6a809004c0ec495e84172d2fbfdf7e92.aspx
+DTSTART:20270223T180000Z
+DTEND:20270223T210000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:321aa7e2-b5dd-404e-84dd-ce7ec43e7883
+LOCATION:Carmel, IN 
+ - Room Catlin A & B
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Planning Advisory Committee (PAC) - February 24, 2027
+CLASS:PUBLIC
+CREATED:20261202T013640Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/5ea932a241ea4a8eaf56c3e786f51c80.aspx
+DTSTART:20270224T150000Z
+DTEND:20270224T210000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:8d5d8ab1-6720-4c2c-aba6-7fb548321e52
+LOCATION:Carmel, IN 
+ - Room Catlin A & B
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Large Load Working Group (LLWG) - February 25, 2027
+CLASS:PUBLIC
+CREATED:20261202T013641Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/cf8055dc0c504047a0f992eb990dbbab.aspx
+DTSTART:20270225T150000Z
+DTEND:20270225T210000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:ba231613-7b28-4bc9-ab49-9ad7d68b8f76
+LOCATION:Conference Call/WebEx Only 
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Expedited Project Review Technical Study Task Force (EPR-TSTF) - March 2, 2027
+CLASS:PUBLIC
+CREATED:20261202T013641Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/29e629b3ceae468aa9605ce419bff82a.aspx
+DTSTART:20270302T150000Z
+DTEND:20270302T160000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:09aed48b-ebb5-40f2-b812-9a6174ddf35a
+LOCATION:Conference Call/WebEx Only 
+ - Room Other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=en-us:Planning Compliance Agreement Task Team (PCATT-Closed) - March 5, 2027
+CLASS:PUBLIC
+CREATED:20261202T013641Z
+DESCRIPTION: Adding this meeting to your calendar does not mean that you are registered. \nhttps://www.misoenergy.org/link/1893d4caed2c43f6b1ad17b24bd05b04.aspx
+DTSTART:20270305T150000Z
+DTEND:20270305T170000Z
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+UID:03e58626-a073-43c6-af62-eee9334fb804
 LOCATION:Conference Call/WebEx Only 
 END:VEVENT
 END:VCALENDAR

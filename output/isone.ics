@@ -7,7 +7,7 @@ X-WR-CALNAME:ISO-NE Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:166276@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T130005Z
 SUMMARY:ISO-NE Morning Report Published on www.iso-ne.com
 DESCRIPTION:The ISO-NE Morning Report has been published successfully\nhttps://www.iso-ne.com/event-details?eventId=166276
@@ -15,7 +15,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166276
 END:VEVENT
 BEGIN:VEVENT
 UID:166277@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T155632Z
 SUMMARY:ISO-NE Forecast Capacity Analysis Report Published on www.iso-ne.com
 DESCRIPTION:The ISO-NE Forecast Capacity Analysis Report has been published successfully.\nhttps://www.iso-ne.com/event-details?eventId=166277
@@ -23,7 +23,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166277
 END:VEVENT
 BEGIN:VEVENT
 UID:166278@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T170004Z
 SUMMARY:ISO-NE Morning Report Published on www.iso-ne.com
 DESCRIPTION:The ISO-NE Morning Report has been published successfully\nhttps://www.iso-ne.com/event-details?eventId=166278
@@ -31,7 +31,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166278
 END:VEVENT
 BEGIN:VEVENT
 UID:166279@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T182828Z
 SUMMARY:Day Ahead Market Results for  20261202  are now available
 DESCRIPTION:Day Ahead Market Results for 20261202 are now available\nhttps://www.iso-ne.com/event-details?eventId=166279
@@ -39,7 +39,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166279
 END:VEVENT
 BEGIN:VEVENT
 UID:166280@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T190417Z
 SUMMARY:Final Regulation Clearing Prices for 20261130 are now available
 DESCRIPTION:Final Regulation Clearing Prices for 20261130 are now available\nhttps://www.iso-ne.com/event-details?eventId=166280
@@ -47,7 +47,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166280
 END:VEVENT
 BEGIN:VEVENT
 UID:166281@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T190428Z
 SUMMARY:Final Reserve Zone Prices and Designation for 20261130 are now available
 DESCRIPTION:Final Reserve Zone Prices and Designation for 20261130 are now available\nhttps://www.iso-ne.com/event-details?eventId=166281
@@ -55,7 +55,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166281
 END:VEVENT
 BEGIN:VEVENT
 UID:166282@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T190557Z
 SUMMARY:Final Real Time Prices for  20261130 are now available
 DESCRIPTION:Final Real Time Prices for  20261130 are now available\nhttps://www.iso-ne.com/event-details?eventId=166282
@@ -63,7 +63,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166282
 END:VEVENT
 BEGIN:VEVENT
 UID:166254@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T200000Z
 SUMMARY:On Tuesday\, December 1st\, ISO New England will be performing maintenance on its eMKT and eFTR Production environments from 15:00 to 18:00. 
 DESCRIPTION:On Tuesday\, December 1st\, ISO New England will be performing maintenance on its eMKT and eFTR Production environments from 15:00 to 18:00.\n\nDuring this outage\, eMKT and eFTR applications may be intermittently unavailable. DRMUI will also be unavailable during this time period.\nhttps://www.iso-ne.com/event-details?eventId=166254
@@ -71,7 +71,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166254
 END:VEVENT
 BEGIN:VEVENT
 UID:166283@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T203432Z
 SUMMARY:ISO-NE Forecast Capacity Analysis Report Published on www.iso-ne.com
 DESCRIPTION:The ISO-NE Forecast Capacity Analysis Report has been published successfully.\nhttps://www.iso-ne.com/event-details?eventId=166283
@@ -79,15 +79,31 @@ URL:https://www.iso-ne.com/event-details?eventId=166283
 END:VEVENT
 BEGIN:VEVENT
 UID:166284@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261201T210120Z
 SUMMARY:ISO-NE Next Day Operational Capacity Report Published on www.iso-ne.com
 DESCRIPTION:The ISO-NE Next Day Operational Capacity Report has been published successfully\nhttps://www.iso-ne.com/event-details?eventId=166284
 URL:https://www.iso-ne.com/event-details?eventId=166284
 END:VEVENT
 BEGIN:VEVENT
+UID:166285@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T023829Z
+SUMMARY:ISO-NE Forecast Capacity Analysis Report Published on www.iso-ne.com
+DESCRIPTION:The ISO-NE Forecast Capacity Analysis Report has been published successfully.\nhttps://www.iso-ne.com/event-details?eventId=166285
+URL:https://www.iso-ne.com/event-details?eventId=166285
+END:VEVENT
+BEGIN:VEVENT
+UID:166286@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T130005Z
+SUMMARY:ISO-NE Morning Report Published on www.iso-ne.com
+DESCRIPTION:The ISO-NE Morning Report has been published successfully\nhttps://www.iso-ne.com/event-details?eventId=166286
+URL:https://www.iso-ne.com/event-details?eventId=166286
+END:VEVENT
+BEGIN:VEVENT
 UID:161481@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261202T150000Z
 DTEND:20261202T160000Z
 SUMMARY:Webinar: Quarterly Settlements Forum
@@ -96,8 +112,24 @@ DESCRIPTION:This webinar covers ISO New England settlements and billing.\n\nAg
 URL:https://www.iso-ne.com/event-details?eventId=161481
 END:VEVENT
 BEGIN:VEVENT
+UID:166287@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T160203Z
+SUMMARY:ISO-NE Forecast Capacity Analysis Report Published on www.iso-ne.com
+DESCRIPTION:The ISO-NE Forecast Capacity Analysis Report has been published successfully.\nhttps://www.iso-ne.com/event-details?eventId=166287
+URL:https://www.iso-ne.com/event-details?eventId=166287
+END:VEVENT
+BEGIN:VEVENT
+UID:166288@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T160900Z
+SUMMARY:LT2 2027 FTR Auction Results Available
+DESCRIPTION:The LT2 2027 Financial Transmission Rights (FTR) Auction results are now available to registered FTR Bidders via their\n\naccess to the eFTR application\, and the publicly available Locational Clearing Price information and FTR Award\n\ninformation are available at the link below.\n\n\n\nFTR Auction Results\nhttps://www.iso-ne.com/event-details?eventId=166288
+URL:https://www.iso-ne.com/event-details?eventId=166288
+END:VEVENT
+BEGIN:VEVENT
 UID:159984@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261202T170000Z
 DTEND:20261202T203000Z
 SUMMARY:Consumer Liaison Group Meeting
@@ -106,16 +138,88 @@ DESCRIPTION:Stakeholder forum between ISO New England and regional consumer orga
 URL:https://www.iso-ne.com/event-details?eventId=159984
 END:VEVENT
 BEGIN:VEVENT
+UID:166290@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T170005Z
+SUMMARY:ISO-NE Morning Report Published on www.iso-ne.com
+DESCRIPTION:The ISO-NE Morning Report has been published successfully\nhttps://www.iso-ne.com/event-details?eventId=166290
+URL:https://www.iso-ne.com/event-details?eventId=166290
+END:VEVENT
+BEGIN:VEVENT
+UID:166291@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T181353Z
+SUMMARY:Day Ahead Market Results for  20261203  are now available
+DESCRIPTION:Day Ahead Market Results for 20261203 are now available\nhttps://www.iso-ne.com/event-details?eventId=166291
+URL:https://www.iso-ne.com/event-details?eventId=166291
+END:VEVENT
+BEGIN:VEVENT
 UID:166191@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261202T190000Z
-SUMMARY:ISO New England will perform scheduled maintenance on its Production systems on Wednesday\, December 2\, 2026\, from 2:00 PM to 4:00 PM\, which will affect Wind and Solar power forecasting services.
-DESCRIPTION:ISO New England will perform scheduled maintenance on its Production systems on Wednesday\, December 2\, 2026\, from 2:00 PM to 4:00 PM\, which will affect Wind and Solar power forecasting services.\n\nDuring this maintenance window\, these systems will be intermittently unavailable.\nhttps://www.iso-ne.com/event-details?eventId=166191
+SUMMARY:ISO New England will perform scheduled maintenance on its Production systems on Wednesday\, December 2\, 2026\, from 2:00 PM to 6:00 PM\, which will affect Wind and Solar power forecasting services.
+DESCRIPTION:**Updated**\n\nISO New England will perform scheduled maintenance on its Production systems on Wednesday\, December 2\, 2026\, from 2:00 PM to 6:00 PM. Please note that the maintenance window has been extended from the originally scheduled end time of 4:00 PM.\n\nDuring this period\, Wind and Solar power forecasting services may be intermittently unavailable as maintenance activities are performed.\nhttps://www.iso-ne.com/event-details?eventId=166191
 URL:https://www.iso-ne.com/event-details?eventId=166191
 END:VEVENT
 BEGIN:VEVENT
+UID:166292@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T202854Z
+SUMMARY:ISO-NE Forecast Capacity Analysis Report Published on www.iso-ne.com
+DESCRIPTION:The ISO-NE Forecast Capacity Analysis Report has been published successfully.\nhttps://www.iso-ne.com/event-details?eventId=166292
+URL:https://www.iso-ne.com/event-details?eventId=166292
+END:VEVENT
+BEGIN:VEVENT
+UID:166293@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T210004Z
+SUMMARY:ISO-NE Next Day Operational Capacity Report Published on www.iso-ne.com
+DESCRIPTION:The ISO-NE Next Day Operational Capacity Report has been published successfully\nhttps://www.iso-ne.com/event-details?eventId=166293
+URL:https://www.iso-ne.com/event-details?eventId=166293
+END:VEVENT
+BEGIN:VEVENT
+UID:166294@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T210224Z
+SUMMARY:Final Regulation Clearing Prices for 20261201 are now available
+DESCRIPTION:Final Regulation Clearing Prices for 20261201 are now available\nhttps://www.iso-ne.com/event-details?eventId=166294
+URL:https://www.iso-ne.com/event-details?eventId=166294
+END:VEVENT
+BEGIN:VEVENT
+UID:166295@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T210235Z
+SUMMARY:Final Reserve Zone Prices and Designation for 20261201 are now available
+DESCRIPTION:Final Reserve Zone Prices and Designation for 20261201 are now available\nhttps://www.iso-ne.com/event-details?eventId=166295
+URL:https://www.iso-ne.com/event-details?eventId=166295
+END:VEVENT
+BEGIN:VEVENT
+UID:166296@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261202T210405Z
+SUMMARY:Final Real Time Prices for  20261201 are now available
+DESCRIPTION:Final Real Time Prices for  20261201 are now available\nhttps://www.iso-ne.com/event-details?eventId=166296
+URL:https://www.iso-ne.com/event-details?eventId=166296
+END:VEVENT
+BEGIN:VEVENT
+UID:166289@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261203T000000Z
+SUMMARY:ISO New England will be performing a maintenance outage of CROW Outage Scheduler in Production and Sandbox environments on Wednesday\, December 2nd\, 2026 between 19:00 and 21:00 hrs.
+DESCRIPTION:ISO New England will be performing a maintenance outage of CROW Outage Scheduler in Production and Sandbox environments on Wednesday\, December 2nd\, 2026 between 19:00 and 21:00 hrs. During this time\, Production and Sandbox CROW web application and web services will be intermittently unavailable.\nhttps://www.iso-ne.com/event-details?eventId=166289
+URL:https://www.iso-ne.com/event-details?eventId=166289
+END:VEVENT
+BEGIN:VEVENT
+UID:166297@iso-ne.com
+DTSTAMP:20261203T063425Z
+DTSTART:20261203T002457Z
+SUMMARY:ISO-NE Forecast Capacity Analysis Report Published on www.iso-ne.com
+DESCRIPTION:The ISO-NE Forecast Capacity Analysis Report has been published successfully.\nhttps://www.iso-ne.com/event-details?eventId=166297
+URL:https://www.iso-ne.com/event-details?eventId=166297
+END:VEVENT
+BEGIN:VEVENT
 UID:160085@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261203T150000Z
 DTEND:20261203T193000Z
 SUMMARY:NEPOOL Participants Committee Meeting
@@ -125,7 +229,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160085
 END:VEVENT
 BEGIN:VEVENT
 UID:165598@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261207T140000Z
 DTEND:20261207T173000Z
 SUMMARY:Distributed Generation Forecast Working Group (DGFWG) Meeting
@@ -135,9 +239,9 @@ URL:https://www.iso-ne.com/event-details?eventId=165598
 END:VEVENT
 BEGIN:VEVENT
 UID:160109@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261208T143000Z
-DTEND:20261208T213000Z
+DTEND:20261208T173000Z
 SUMMARY:NEPOOL Markets Committee Meeting
 LOCATION:Virtual
 DESCRIPTION:NEPOOL meetings\, while not public\, are open to all NEPOOL Participants\, their authorized representatives and\, except as otherwise limited for discussions in executive session\, consumer advocates\, federal and state officials and guests whose attendance has been cleared with the Committee Chair. All those in attendance or participating\, either in person or by phone\, are required to identify themselves and their affiliation at the meeting. Official records and minutes of meetings are posted publicly. No statements made in NEPOOL meetings are to be quoted or published publicly.\n\nWebEx Meeting Calendar\n\nNote: If you wish to dial in via telephone\, please reach out to Peter Asarese for connection details prior to the meeting start date.\n\nFor all other meeting-related inquiries\, please contact the respective committee secretary listed below.\n\nAdd to My Calendar\nContact: Jasleen Singh (jsingh@iso-ne.com)\nhttps://www.iso-ne.com/event-details?eventId=160109
@@ -145,7 +249,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160109
 END:VEVENT
 BEGIN:VEVENT
 UID:160110@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261209T143000Z
 DTEND:20261209T213000Z
 SUMMARY:[CANCELLED] NEPOOL Markets Committee Meeting
@@ -155,7 +259,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160110
 END:VEVENT
 BEGIN:VEVENT
 UID:166052@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261209T180000Z
 DTEND:20261209T213000Z
 SUMMARY:Lessons Learned: Implementing Order No. 2023 Cluster Studies
@@ -165,7 +269,7 @@ URL:https://www.iso-ne.com/event-details?eventId=166052
 END:VEVENT
 BEGIN:VEVENT
 UID:165343@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261211T140000Z
 DTEND:20261211T170000Z
 SUMMARY:IPSAC Meeting
@@ -175,7 +279,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165343
 END:VEVENT
 BEGIN:VEVENT
 UID:160222@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261211T143000Z
 DTEND:20261211T173000Z
 SUMMARY:NEPOOL Load Forecast Committee (LFC) Meeting
@@ -185,7 +289,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160222
 END:VEVENT
 BEGIN:VEVENT
 UID:160210@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261214T150000Z
 DTEND:20261214T170000Z
 SUMMARY:NEPOOL Meter Reader Working Group Meeting
@@ -195,7 +299,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160210
 END:VEVENT
 BEGIN:VEVENT
 UID:160357@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261214T150000Z
 SUMMARY:NEPOOL Membership Subcommittee Meeting
 LOCATION:Zoom
@@ -204,7 +308,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160357
 END:VEVENT
 BEGIN:VEVENT
 UID:160134@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261215T143000Z
 DTEND:20261215T213000Z
 SUMMARY:NEPOOL Transmission Committee Meeting
@@ -214,7 +318,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160134
 END:VEVENT
 BEGIN:VEVENT
 UID:160121@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261216T143000Z
 DTEND:20261216T213000Z
 SUMMARY:NEPOOL Reliability Committee Meeting
@@ -224,7 +328,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160121
 END:VEVENT
 BEGIN:VEVENT
 UID:160146@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261217T140000Z
 DTEND:20261217T213000Z
 SUMMARY:Planning Advisory Committee Meeting
@@ -234,7 +338,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160146
 END:VEVENT
 BEGIN:VEVENT
 UID:160998@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261218T150000Z
 DTEND:20261218T170000Z
 SUMMARY:[CANCELLED] NEPOOL Budget and Finance Subcommittee
@@ -244,7 +348,7 @@ URL:https://www.iso-ne.com/event-details?eventId=160998
 END:VEVENT
 BEGIN:VEVENT
 UID:161796@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20261225T050000Z
 DTEND:20261226T045900Z
 SUMMARY:Christmas Day
@@ -253,7 +357,7 @@ URL:https://www.iso-ne.com/event-details?eventId=161796
 END:VEVENT
 BEGIN:VEVENT
 UID:161797@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270101T050000Z
 DTEND:20270102T045900Z
 SUMMARY:New Year’s Day
@@ -262,7 +366,7 @@ URL:https://www.iso-ne.com/event-details?eventId=161797
 END:VEVENT
 BEGIN:VEVENT
 UID:165125@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270107T150000Z
 DTEND:20270107T193000Z
 SUMMARY:NEPOOL Participants Committee Meeting
@@ -272,7 +376,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165125
 END:VEVENT
 BEGIN:VEVENT
 UID:165319@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270111T150000Z
 SUMMARY:NEPOOL Membership Subcommittee Meeting
 LOCATION:Zoom
@@ -281,7 +385,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165319
 END:VEVENT
 BEGIN:VEVENT
 UID:165138@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270112T143000Z
 DTEND:20270112T213000Z
 SUMMARY:NEPOOL Markets Committee Meeting
@@ -291,17 +395,17 @@ URL:https://www.iso-ne.com/event-details?eventId=165138
 END:VEVENT
 BEGIN:VEVENT
 UID:165139@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270113T143000Z
 DTEND:20270113T213000Z
-SUMMARY:NEPOOL Markets Committee Meeting
+SUMMARY:[CANCELLED] NEPOOL Markets Committee Meeting
 LOCATION:TBD
-DESCRIPTION:NEPOOL meetings\, while not public\, are open to all NEPOOL Participants\, their authorized representatives and\, except as otherwise limited for discussions in executive session\, consumer advocates\, federal and state officials and guests whose attendance has been cleared with the Committee Chair. All those in attendance or participating\, either in person or by phone\, are required to identify themselves and their affiliation at the meeting. Official records and minutes of meetings are posted publicly. No statements made in NEPOOL meetings are to be quoted or published publicly.\n\nWebEx Meeting Calendar\n\nNote: If you wish to dial in via telephone\, please reach out to Peter Asarese for connection details prior to the meeting start date.\n\nFor all other meeting-related inquiries\, please contact the respective committee secretary listed below.\n\nAdd to My Calendar\nContact: Jasleen Singh (jsingh@iso-ne.com)\nhttps://www.iso-ne.com/event-details?eventId=165139
+DESCRIPTION:** CANCELLED **\nNEPOOL meetings\, while not public\, are open to all NEPOOL Participants\, their authorized representatives and\, except as otherwise limited for discussions in executive session\, consumer advocates\, federal and state officials and guests whose attendance has been cleared with the Committee Chair. All those in attendance or participating\, either in person or by phone\, are required to identify themselves and their affiliation at the meeting. Official records and minutes of meetings are posted publicly. No statements made in NEPOOL meetings are to be quoted or published publicly.\n\nWebEx Meeting Calendar\n\nNote: If you wish to dial in via telephone\, please reach out to Peter Asarese for connection details prior to the meeting start date.\n\nFor all other meeting-related inquiries\, please contact the respective committee secretary listed below.\n\nAdd to My Calendar\nContact: Jasleen Singh (jsingh@iso-ne.com)\nhttps://www.iso-ne.com/event-details?eventId=165139
 URL:https://www.iso-ne.com/event-details?eventId=165139
 END:VEVENT
 BEGIN:VEVENT
 UID:165188@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270115T150000Z
 DTEND:20270115T170000Z
 SUMMARY:NEPOOL Budget and Finance Subcommittee
@@ -311,7 +415,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165188
 END:VEVENT
 BEGIN:VEVENT
 UID:161798@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270118T050000Z
 DTEND:20270119T045900Z
 SUMMARY:Martin Luther King Day
@@ -320,7 +424,7 @@ URL:https://www.iso-ne.com/event-details?eventId=161798
 END:VEVENT
 BEGIN:VEVENT
 UID:165163@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270120T143000Z
 DTEND:20270120T213000Z
 SUMMARY:NEPOOL Reliability Committee Meeting
@@ -330,7 +434,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165163
 END:VEVENT
 BEGIN:VEVENT
 UID:165176@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270121T143000Z
 DTEND:20270121T213000Z
 SUMMARY:NEPOOL Transmission Committee Meeting
@@ -340,7 +444,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165176
 END:VEVENT
 BEGIN:VEVENT
 UID:165350@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270126T140000Z
 DTEND:20270126T213000Z
 SUMMARY:Planning Advisory Committee Meeting
@@ -350,7 +454,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165350
 END:VEVENT
 BEGIN:VEVENT
 UID:165209@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270128T143000Z
 DTEND:20270128T170000Z
 SUMMARY:NEPOOL Emerging Technologies Working Group Meeting
@@ -360,7 +464,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165209
 END:VEVENT
 BEGIN:VEVENT
 UID:165320@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270129T150000Z
 SUMMARY:NEPOOL Membership Subcommittee Meeting
 LOCATION:Zoom
@@ -369,7 +473,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165320
 END:VEVENT
 BEGIN:VEVENT
 UID:165126@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270204T150000Z
 DTEND:20270204T193000Z
 SUMMARY:NEPOOL Participants Committee Meeting
@@ -379,7 +483,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165126
 END:VEVENT
 BEGIN:VEVENT
 UID:165189@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270205T150000Z
 DTEND:20270205T170000Z
 SUMMARY:NEPOOL Budget and Finance Subcommittee
@@ -389,7 +493,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165189
 END:VEVENT
 BEGIN:VEVENT
 UID:165599@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270208T143000Z
 DTEND:20270208T170000Z
 SUMMARY:Distributed Generation Forecast Working Group (DGFWG) Meeting
@@ -399,7 +503,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165599
 END:VEVENT
 BEGIN:VEVENT
 UID:165321@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270208T150000Z
 SUMMARY:NEPOOL Membership Subcommittee Meeting
 LOCATION:Zoom
@@ -408,7 +512,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165321
 END:VEVENT
 BEGIN:VEVENT
 UID:165140@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270209T143000Z
 DTEND:20270209T213000Z
 SUMMARY:NEPOOL Markets Committee Meeting
@@ -418,7 +522,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165140
 END:VEVENT
 BEGIN:VEVENT
 UID:165141@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270210T143000Z
 DTEND:20270210T213000Z
 SUMMARY:NEPOOL Markets Committee Meeting
@@ -428,7 +532,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165141
 END:VEVENT
 BEGIN:VEVENT
 UID:165213@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270212T143000Z
 DTEND:20270212T173000Z
 SUMMARY:NEPOOL Load Forecast Committee Meeting
@@ -438,7 +542,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165213
 END:VEVENT
 BEGIN:VEVENT
 UID:161799@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270215T050000Z
 DTEND:20270216T045900Z
 SUMMARY:President’s Day
@@ -447,7 +551,7 @@ URL:https://www.iso-ne.com/event-details?eventId=161799
 END:VEVENT
 BEGIN:VEVENT
 UID:165190@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270219T150000Z
 DTEND:20270219T170000Z
 SUMMARY:NEPOOL Budget and Finance Subcommittee
@@ -457,7 +561,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165190
 END:VEVENT
 BEGIN:VEVENT
 UID:165177@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270223T143000Z
 DTEND:20270223T213000Z
 SUMMARY:NEPOOL Transmission Committee Meeting
@@ -467,7 +571,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165177
 END:VEVENT
 BEGIN:VEVENT
 UID:165164@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270224T143000Z
 DTEND:20270224T213000Z
 SUMMARY:NEPOOL Reliability Committee Meeting
@@ -477,7 +581,7 @@ URL:https://www.iso-ne.com/event-details?eventId=165164
 END:VEVENT
 BEGIN:VEVENT
 UID:165351@iso-ne.com
-DTSTAMP:20261202T013707Z
+DTSTAMP:20261203T063425Z
 DTSTART:20270225T140000Z
 DTEND:20270225T213000Z
 SUMMARY:Planning Advisory Committee Meeting

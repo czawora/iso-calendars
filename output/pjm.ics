@@ -6,1650 +6,1865 @@ METHOD:PUBLISH
 X-WR-CALNAME:PJM Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-DTEND:20261201T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261201T110000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={B1F78C36-AFC8-4FE1-A5F8-737D4364CA23}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261201T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261201T110000
 SEQUENCE:119678735
 SUMMARY:Planning Committee
-UID:a6fcd677-5c24-4d8b-9c03-f520c4ed2403
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={B1F78C36-AFC8-4FE1-A5F8-737D4364C
- A23}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:9885ce3a-8a26-492c-8f2e-cd5ae9657b74
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261201T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261201T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={646BCDDD-6541-4527-88DE-7D842F29F67D}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261201T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261201T130000
 SEQUENCE:119385548
 SUMMARY:Transmission Expansion Advisory Committee
-UID:b7b736c6-5ab0-4cbc-b8c6-5cb07d229200
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={646BCDDD-6541-4527-88DE-7D842F29F
- 67D}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:da81d426-3fbe-4eb0-b1a8-4165ffcdc5a6
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261202T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261202T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={6C6B7638-0D84-4C01-9572-9C2A284B2734}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261202T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261202T090000
 SEQUENCE:119385558
 SUMMARY:Market Implementation Committee
-UID:cd16a355-7fec-4e98-8ea0-23c8a1d2decf
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={6C6B7638-0D84-4C01-9572-9C2A284B2
- 734}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:8c690b2a-5568-4b82-b32d-a300a1c72671
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261203T140000
-DTSTAMP:20261206T144848Z
-DTSTART:20261203T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={2FAAD949-4895-489D-926A-91791C5C9788}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261203T140000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261203T090000
 SEQUENCE:119385561
 SUMMARY:Operating Committee
-UID:27ab8b11-5490-40f5-a422-b74811dd37d3
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={2FAAD949-4895-489D-926A-91791C5C9
- 788}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:d270d521-2b74-483e-9a48-d75f25766d8d
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261203T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261203T141500
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={7167BC59-D00F-4E3C-BF56-4EF0FAF30052}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261203T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261203T141500
 SEQUENCE:119737758
 SUMMARY:MIC Special Session - Offer Verification Education
-UID:0121eefe-4ea8-481f-88c5-64c08f68c839
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={7167BC59-D00F-4E3C-BF56-4EF0FAF30
- 052}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:33fca500-9f11-4072-a5a2-6fd9e032e298
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261203T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261203T150000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={5807B0A8-280F-4C74-B2FF-8DB781F4CC31}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261203T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261203T150000
 SEQUENCE:119737684
 SUMMARY:Independent State Agencies Committee
-UID:b489667a-9a88-4519-8bc7-a7b42cbe0479
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={5807B0A8-280F-4C74-B2FF-8DB781F4C
- C31}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:9eabd0be-63d7-417e-a748-a570d1f22f6b
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261204T110000
-DTSTAMP:20261206T144848Z
-DTSTART:20261204T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={9C36F50A-612C-44EF-B443-17B97D411A7C}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261204T110000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261204T090000
 SEQUENCE:119697589
 SUMMARY:Market Monitoring Unit – Advisory Committee
-UID:25aaade2-a1a4-459f-a212-aa97014132e1
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={9C36F50A-612C-44EF-B443-17B97D411
- A7C}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:776f5b65-b2a5-4ac1-83a2-7055c7a412a2
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261204T150000
-DTSTAMP:20261206T144848Z
-DTSTART:20261204T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={E11021FD-8B15-4402-BD5B-52E493A42942}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261204T150000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261204T130000
 SEQUENCE:119385563
 SUMMARY:PJM/MISO IPSAC
-UID:cc51cf91-1d8c-4be1-afad-62048f62c142
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={E11021FD-8B15-4402-BD5B-52E493A42
- 942}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:7ac47c26-ad0d-42f3-982c-4f602050ba58
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261207T100000
-DTSTAMP:20261206T144848Z
-DTSTART:20261207T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={808B46EC-AE3D-467A-B2B7-7B50C159DA8E}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261207T100000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261207T090000
 SEQUENCE:119385568
 SUMMARY:Reliability Standards & Compliance Subcommittee
-UID:845f5eb6-9875-4a68-a977-b6cd91eee4b4
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={808B46EC-AE3D-467A-B2B7-7B50C159D
- A8E}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:d53b175d-ee04-4b45-b52f-a15593216670
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261207T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261207T100000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={72C4C69F-C7BE-4FF6-96AB-9D918CB8BCBC}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261207T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261207T100000
 SEQUENCE:119494093
 SUMMARY:Resource Adequacy Analysis Subcommittee
-UID:7cd67598-b2a8-4520-8c23-4b34704397e1
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={72C4C69F-C7BE-4FF6-96AB-9D918CB8B
- CBC}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:f9d1e0dd-76f0-4197-8bc9-f59972461824
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261207T150000
-DTSTAMP:20261206T144848Z
-DTSTART:20261207T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={0C3B45AF-A1FC-48F2-84B4-9A8F0F5EEB39}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261207T150000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261207T130000
 SEQUENCE:119385569
 SUMMARY:Tech Change Forum
-UID:f2cdf46c-d88b-4171-ac7c-03ee6f3658d9
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={0C3B45AF-A1FC-48F2-84B4-9A8F0F5EE
- B39}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:30a82325-0e34-4c3f-9a6f-aea994664570
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261208T100000
-DTSTAMP:20261206T144848Z
-DTSTART:20261208T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={2A9D9DB1-F6E5-4281-9759-196401746252}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261208T100000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261208T090000
 SEQUENCE:119385571
 SUMMARY:Dispatcher Training Subcommittee
-UID:e7033495-68d2-4f7a-9b6b-4723f1ce0a3a
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={2A9D9DB1-F6E5-4281-9759-196401746
- 252}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:8e1c5752-0f1a-4c32-b1ce-5ea3f4823394
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261208T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261208T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={259262C8-6787-4079-A390-A17E46EB9FDF}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261208T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261208T090000
 SEQUENCE:119575506
 SUMMARY:TEAC Special Session - Order 1920
-UID:58244d77-aafc-4d52-8190-b8702f612cd1
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={259262C8-6787-4079-A390-A17E46EB9
- FDF}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:37e0eb60-0052-46de-9f50-75310386b5cc
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261208T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261208T110000
-SEQUENCE:119478472
-SUMMARY:Audit Advisory Committee
-UID:ee10953b-1381-47b7-ae47-be7d489895dd
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={AC759007-4C62-4D8C-B917-8EB581131
- 845}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
-END:VEVENT
-BEGIN:VEVENT
-DTEND:20261209T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261209T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={AF41C686-3FD9-4D34-B20C-FA10C4A2A1B7}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261209T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261209T090000
 SEQUENCE:119673377
 SUMMARY:Post CIFP Workshop - Large Load Registry Manual
-UID:57052a20-8a07-4226-a0f1-8622682f5c71
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={AF41C686-3FD9-4D34-B20C-FA10C4A2A
- 1B7}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:84502103-8755-4079-82e1-f68e8207b037
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261210T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261210T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={0AFB2AC5-60EE-4241-907F-D2C0D0E24726}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261210T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261210T090000
 SEQUENCE:119385585
 SUMMARY:Subregional RTEP Committee - Southern
-UID:f2608f36-df1b-40ad-8a4a-718fa8288b7f
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={0AFB2AC5-60EE-4241-907F-D2C0D0E24
- 726}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:ca91b3ec-a8a5-4169-9245-5636570f602d
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261210T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261210T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={24E130CF-100C-46C7-A707-751F7B9DBD6B}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261210T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261210T130000
 SEQUENCE:119385583
 SUMMARY:Subregional RTEP Committee - Mid-Atlantic
-UID:aa998220-ed1f-4fa1-b3d4-fc4b3233fdd1
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={24E130CF-100C-46C7-A707-751F7B9DB
- D6B}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:15bd31bd-ea15-4a5d-be85-f9e1bf371cc5
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261211T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261211T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={7A1ED19B-1DD9-4893-8DA4-2FBD77845CC5}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261211T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261211T090000
 SEQUENCE:119453717
 SUMMARY:Inter-Regional Planning Stakeholder Advisory Committee - New York /
   New England
-UID:f5ce733b-fffd-4319-82b0-8bae11887acc
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={7A1ED19B-1DD9-4893-8DA4-2FBD77845
- CC5}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:fde5d399-2385-4347-91c2-dcf183f4eb8a
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261211T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261211T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={FD67EF3F-B43F-4470-8FFC-C54B74E2A65B}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261211T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261211T130000
 SEQUENCE:119385586
 SUMMARY:Subregional RTEP Committee - Western
-UID:9794cca5-0491-45fc-9992-a62f6733d8b4
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={FD67EF3F-B43F-4470-8FFC-C54B74E2A
- 65B}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:3a6bd7db-e2a3-41b4-9f69-dfea21c809f2
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261214T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261214T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={8E87E558-3779-49E8-A3D3-F15627B1E77A}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261214T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261214T090000
 SEQUENCE:119760431
 SUMMARY:Interim Resource Adequacy Service (IRAS) Workshop
-UID:8d36760f-27f9-4d60-8588-9684fbab66e3
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={8E87E558-3779-49E8-A3D3-F15627B1E
- 77A}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:375a731c-7609-4d34-aa3f-2d50db2f5e37
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261214T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261214T100000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={53A808B6-DD1A-4B8B-96F3-80CE306A9D31}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261214T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261214T100000
 SEQUENCE:119385587
 SUMMARY:Stakeholder Process Forum
-UID:1f613771-5f3c-4af4-9d8b-637cdf2ffd04
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={53A808B6-DD1A-4B8B-96F3-80CE306A9
- D31}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:a2dc8b92-a475-4a79-9e94-60f1f3a7c7c5
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261214T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261214T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={D109623B-3959-4EBD-9C01-10C729C19B8E}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261214T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261214T130000
 SEQUENCE:119587299
 SUMMARY:Interconnection Process Subcommittee
-UID:0499471f-12c9-4786-a174-99d33051e52e
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={D109623B-3959-4EBD-9C01-10C729C19
- B8E}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:66c0f286-a824-4abc-b4b0-596541e7a3d5
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261215T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261215T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={048EB86E-0878-458D-992C-F0F16EB14DF9}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261215T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261215T090000
 SEQUENCE:119656722
 SUMMARY:Co-Located Load Order Workshop
-UID:76082e70-cf3b-4c1d-9388-e1b7c896b434
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={048EB86E-0878-458D-992C-F0F16EB14
- DF9}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:ced749dc-9db0-49c5-bedd-cea1e61cbc98
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261215T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261215T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={735496E4-F8B7-417B-A02B-54DCB922A81A}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261215T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261215T130000
 SEQUENCE:119385588
 SUMMARY:Risk Management Committee
-UID:9ac1acd6-e484-4400-b895-356db325e1dd
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={735496E4-F8B7-417B-A02B-54DCB922A
- 81A}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:59309ec2-85e8-46db-ba84-1d0b53228b4f
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261216T110000
-DTSTAMP:20261206T144848Z
-DTSTART:20261216T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={B5366FE4-DE3A-4886-B19C-1B4E3C63264A}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261216T110000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261216T090000
 SEQUENCE:119634670
 SUMMARY:Markets and Reliability Committee
-UID:d4888273-1896-43f0-a6d1-dd92f0d92c40
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={B5366FE4-DE3A-4886-B19C-1B4E3C632
- 64A}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:7eedd80d-5172-4b1e-bc3a-fcc50c88411a
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261216T170000
-DTSTAMP:20261206T144848Z
-DTSTART:20261216T110000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={D4BA4D73-38B5-476D-B724-9BBE3EC0AE8A}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261216T170000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261216T110000
 SEQUENCE:119634625
 SUMMARY:Members Committee
-UID:62715550-f9e2-4b61-ab8a-d94692f4d56f
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={D4BA4D73-38B5-476D-B724-9BBE3EC0A
- E8A}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:58083231-a06e-499e-a87d-58a0b619db8e
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261217T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261217T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={49C7AD3D-4ED2-48A1-9976-E72C3D3840A5}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261217T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261217T090000
 SEQUENCE:119662116
 SUMMARY:Distributed Resources Subcommittee
-UID:2280b16f-e655-4a3c-84c8-18adc975a715
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={49C7AD3D-4ED2-48A1-9976-E72C3D384
- 0A5}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:bb9b4393-dc43-4bdb-81de-83859f25b2b8
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261217T170000
-DTSTAMP:20261206T144848Z
-DTSTART:20261217T150000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={8F6DFE46-5D8F-4CAD-AC7F-CA5E193F2676}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261217T170000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261217T150000
 SEQUENCE:118630532
 SUMMARY:Finance Committee - Public Materials Only (No Registration)
-UID:1412e404-be0d-4443-b4df-32d1d7edb5a4
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={8F6DFE46-5D8F-4CAD-AC7F-CA5E193F2
- 676}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:c41d5211-795d-4ae5-9e89-c30cf7d97ab7
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261218T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20261218T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={7F8B6474-F152-4EBA-8CF9-067C23916528}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261218T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261218T090000
 SEQUENCE:119703491
 SUMMARY:Load Analysis Subcommittee
-UID:b3666469-4df5-4bb1-bcb6-4d4fbf6de1c5
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={7F8B6474-F152-4EBA-8CF9-067C23916
- 528}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:f8079740-693a-4fdd-a869-8a46f8ab77dd
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261221T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20261221T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={85276CC5-33AD-491F-A059-D5DF20CBADD0}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261221T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261221T090000
 SEQUENCE:119703548
 SUMMARY:TEAC Special Session - 2026 RTEP Window 1 Update
-UID:62faf194-a5cc-432f-b6b3-730c47faba95
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={85276CC5-33AD-491F-A059-D5DF20CBA
- DD0}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:44cadcf3-10e8-4e6d-b61f-a0bb1d0f4a96
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261221T170000
-DTSTAMP:20261206T144848Z
-DTSTART:20261221T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={5D3AD1DE-BF8E-4800-A36C-89DA0A0B850B}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261221T170000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261221T130000
 SEQUENCE:119385597
 SUMMARY:MC Information Webinar
-UID:0fcee79f-355c-4d60-bb4e-5994e1622179
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={5D3AD1DE-BF8E-4800-A36C-89DA0A0B8
- 50B}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:bccbb46c-74f1-4e9e-9c36-eab66ef3c882
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261223T200000
-DTSTAMP:20261206T144848Z
-DTSTART:20261223T080000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={570CC435-BFBD-4994-9F85-8EA9F8B98171}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261223T200000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261223T080000
 SEQUENCE:117640959
 SUMMARY:Contingency Day
-UID:1b0133d7-0171-41a1-bba1-6e6ed0348654
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={570CC435-BFBD-4994-9F85-8EA9F8B98
- 171}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:9ebd2369-a6b8-4f29-a2bd-e306d67b571f
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261224T200000
-DTSTAMP:20261206T144848Z
-DTSTART:20261224T080000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={F114AD53-2672-41FC-A96D-FEC244B43D9A}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261224T200000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261224T080000
 SEQUENCE:117640801
 SUMMARY:No Meetings - In accordance with PJM Manual 34\, no committee meeti
  ngs are to occur on the identified No Meeting days without unanimous conse
  nt of the members of the committee.
-UID:d1f2e095-4597-4cb5-a5cd-62d7dedc1de7
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={F114AD53-2672-41FC-A96D-FEC244B43
- D9A}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:6fbd2295-6fc1-4ddb-b165-e199c34e18a8
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261228T200000
-DTSTAMP:20261206T144848Z
-DTSTART:20261228T080000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={B620DCBC-42F7-42E8-814A-038F3050EEDF}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261228T200000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261228T080000
 SEQUENCE:117640803
 SUMMARY:No Meetings - In accordance with PJM Manual 34\, no committee meeti
  ngs are to occur on the identified No Meeting days without unanimous conse
  nt of the members of the committee.
-UID:74b5d8b2-558c-4925-8cb4-6ea44dcc88a8
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={B620DCBC-42F7-42E8-814A-038F3050E
- EDF}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:f8b7804b-3615-4dbf-8985-ce3a231f3621
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261229T200000
-DTSTAMP:20261206T144848Z
-DTSTART:20261229T080000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={C51D6A56-EF2C-49BE-9E67-3090724ADF1F}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261229T200000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261229T080000
 SEQUENCE:117640806
 SUMMARY:No Meetings - In accordance with PJM Manual 34\, no committee meeti
  ngs are to occur on the identified No Meeting days without unanimous conse
  nt of the members of the committee.
-UID:f81b7fa0-2994-408a-8b04-791b7ab77f35
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={C51D6A56-EF2C-49BE-9E67-3090724AD
- F1F}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:42de0390-e7b6-475a-8edc-f99624a1268c
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261230T200000
-DTSTAMP:20261206T144848Z
-DTSTART:20261230T080000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={7A515797-A0A0-49BC-B963-F2C441AD0C0D}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261230T200000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261230T080000
 SEQUENCE:117640810
 SUMMARY:No Meetings - In accordance with PJM Manual 34\, no committee meeti
  ngs are to occur on the identified No Meeting days without unanimous conse
  nt of the members of the committee.
-UID:2ca90948-6c61-4158-99ab-fcf54e6a2fb5
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={7A515797-A0A0-49BC-B963-F2C441AD0
- C0D}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:f99ebdee-ed81-4843-ac93-ea2f7c83e980
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261231T200000
-DTSTAMP:20261206T144848Z
-DTSTART:20261231T080000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={1541A3D9-26F9-42AC-A949-C60305EDDC5E}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20261231T200000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20261231T080000
 SEQUENCE:117640812
 SUMMARY:No Meetings - In accordance with PJM Manual 34\, no committee meeti
  ngs are to occur on the identified No Meeting days without unanimous conse
  nt of the members of the committee.
-UID:035b2ff7-695f-40cd-9fd2-e836a5688cba
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={1541A3D9-26F9-42AC-A949-C60305EDD
- C5E}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:4d36a5fe-d24d-4de8-b647-9b36f2b6b87e
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270105T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270105T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={5423D0F6-9442-4336-ADA0-59F9AAF86D36}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270105T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270105T090000
 SEQUENCE:119552560
 SUMMARY:Planning Committee
-UID:5c619c47-9303-4e0b-8d36-71601d2634e9
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={5423D0F6-9442-4336-ADA0-59F9AAF86
- D36}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:82626d24-bb25-4b12-bcd6-f02cb371e85c
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270105T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270105T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={8ACD89A1-3FAF-4C08-BABA-55AB5E0CB73D}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270105T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270105T130000
 SEQUENCE:119552587
 SUMMARY:Transmission Expansion Advisory Committee
-UID:b5e89953-065c-4e8f-8ab3-22bfa9d837ab
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={8ACD89A1-3FAF-4C08-BABA-55AB5E0CB
- 73D}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:b18b5bac-a32b-4f96-9be0-edfa18e853ea
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270106T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270106T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={22EA2629-D174-4A79-8B58-B1790C266FDE}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270106T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270106T090000
 SEQUENCE:119552607
 SUMMARY:Market Implementation Committee
-UID:7681ce10-e941-44c8-9c3c-22d7653c2c81
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={22EA2629-D174-4A79-8B58-B1790C266
- FDE}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:c16d2454-2fa0-4ae7-a3aa-d597e7529c04
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270107T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270107T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={737E29E1-9AF0-4681-A85C-676BCB5E51B6}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270107T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270107T090000
 SEQUENCE:119552654
 SUMMARY:Operating Committee
-UID:85fb17cb-31f4-4725-a868-a0b2d33b3c46
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={737E29E1-9AF0-4681-A85C-676BCB5E5
- 1B6}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:138a23f3-25b0-42a3-86df-3d9cba1126be
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270107T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270107T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={B8C716A2-98E7-413B-8839-A2D347D5F428}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270107T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270107T130000
 SEQUENCE:119557926
 SUMMARY:Risk Management Committee
-UID:56b477cb-d952-4cb0-a83d-1803ae9fa0ce
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={B8C716A2-98E7-413B-8839-A2D347D5F
- 428}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:3fe4abae-2367-43fd-ad5c-5d2af54369a9
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270108T110000
-DTSTAMP:20261206T144848Z
-DTSTART:20270108T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={235630FC-D62B-4474-8182-4B2E92B995E2}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270108T110000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270108T090000
 SEQUENCE:119673485
 SUMMARY:System Operations Subcommittee
-UID:84b5e23c-1f6d-4670-b196-d72b9caa0b4a
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={235630FC-D62B-4474-8182-4B2E92B99
- 5E2}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:948fcd21-32fc-4761-8022-7ad1396853d0
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270108T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270108T110000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={E9598587-6974-4F60-81C9-2E3D2540E4C5}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270108T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270108T110000
 SEQUENCE:119673661
 SUMMARY:System Operations Subcommittee - Transmission
-UID:3b5996f6-6476-4755-a861-28f3d23b9ed5
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={E9598587-6974-4F60-81C9-2E3D2540E
- 4C5}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:129a68e5-6d2d-4fc0-a4ac-2d03f83629e7
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270111T100000
-DTSTAMP:20261206T144848Z
-DTSTART:20270111T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={84A900AE-E9D0-4E3D-888C-F10A7E8DD513}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270111T100000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270111T090000
 SEQUENCE:119743104
 SUMMARY:Reliability Standards & Compliance Subcommittee
-UID:a60ef587-b2ca-4e85-b646-a422e7ea3476
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={84A900AE-E9D0-4E3D-888C-F10A7E8DD
- 513}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:fa1c8e7b-1bde-4f74-be15-61cd9a5e2bad
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270111T150000
-DTSTAMP:20261206T144848Z
-DTSTART:20270111T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={BF13468C-5C7E-4847-B045-2B8461AA9B47}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270111T150000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270111T130000
 SEQUENCE:119675115
 SUMMARY:Tech Change Forum
-UID:d19992e3-a13a-4063-b8ea-a825118cbf16
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={BF13468C-5C7E-4847-B045-2B8461AA9
- B47}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:472bca29-0a0d-416f-b87f-1b842f3d18c3
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270112T100000
-DTSTAMP:20261206T144848Z
-DTSTART:20270112T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={71F0FAF0-195D-425C-A234-3D97E9776FA4}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270112T100000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270112T090000
 SEQUENCE:119673890
 SUMMARY:Dispatcher Training Subcommittee
-UID:e15ce422-ea8e-4956-8d75-e1462d0ab373
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={71F0FAF0-195D-425C-A234-3D97E9776
- FA4}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:57cc858f-981f-4cc0-8ae7-28912f7f3b70
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270119T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270119T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={888F9C68-E0CA-457C-A136-E7AE5E54B990}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270119T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270119T090000
 SEQUENCE:119552959
 SUMMARY:Transmission Owners Agreement-Administrative Committee - Public Mat
  erials Only (No Registration)
-UID:c4c4ab83-b722-4f38-b9ec-aed7be0df776
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={888F9C68-E0CA-457C-A136-E7AE5E54B
- 990}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:1281f616-e0c2-4203-9457-c86ecb6b2afb
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270119T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270119T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={D067EA30-F456-44E5-9897-6B12DB410427}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270119T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270119T090000
 SEQUENCE:119552950
 SUMMARY:Transmission Owners Agreement-Administrative Committee
-UID:6e2ef661-8aa7-4b3a-a8fa-dd668fa5cf96
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={D067EA30-F456-44E5-9897-6B12DB410
- 427}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:990b0066-6fb1-45cc-a13c-63f297c65591
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270120T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270120T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={8B400DFD-AF89-429A-8C66-6B26AEB6EAE3}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270120T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270120T090000
 SEQUENCE:119553398
 SUMMARY:Markets & Reliability Committee
-UID:8a0220f5-a7f5-4c58-94e5-08ceff4764ce
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={8B400DFD-AF89-429A-8C66-6B26AEB6E
- AE3}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:b408b91e-3e19-438f-bbb4-b9a1e5301653
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270120T170000
-DTSTAMP:20261206T144848Z
-DTSTART:20270120T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={B0FFEA36-7F68-4D9D-9D10-668207F7C640}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270120T170000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270120T130000
 SEQUENCE:119553013
 SUMMARY:Members Committee
-UID:aac28996-e94d-4b0f-89b8-eeefa2fe593e
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={B0FFEA36-7F68-4D9D-9D10-668207F7C
- 640}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:2944247c-f77b-436d-9042-4c3d2069f2b6
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270121T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270121T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={F224EA85-B186-4A09-9784-0BA1A3B8BCB6}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270121T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270121T090000
 SEQUENCE:119675187
 SUMMARY:Relay Subcommittee
-UID:3c6c689c-203a-43aa-a3ac-62fd58e658eb
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={F224EA85-B186-4A09-9784-0BA1A3B8B
- CB6}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:c1ad05d7-a6ee-4bac-b249-c1c9d98a24d1
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270122T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270122T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={8106BB79-C65A-47DF-A587-8AF4DFC14389}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270122T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270122T090000
 SEQUENCE:119674932
 SUMMARY:Subregional RTEP Committee - Mid-Atlantic
-UID:fad37ed6-6592-41d0-9513-784ba3c0b2e5
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={8106BB79-C65A-47DF-A587-8AF4DFC14
- 389}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:4524120d-f138-45ba-88a0-7ef62575b486
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270122T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270122T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={8806C1A8-9CF2-41DA-8024-8EC3664ECDD5}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270122T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270122T090000
 SEQUENCE:119674918
 SUMMARY:Subregional RTEP Committee - Southern
-UID:dbd74e8a-3773-4a96-bad3-dec5dae1c66d
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={8806C1A8-9CF2-41DA-8024-8EC3664EC
- DD5}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:bf371a2c-3851-4097-9388-c5dac2bad286
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270122T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270122T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={678EADB9-1ACC-406C-A5FD-C8964694DCF1}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270122T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270122T130000
 SEQUENCE:119674941
 SUMMARY:Subregional RTEP Committee - Western
-UID:b24c75cb-fbe0-41a2-8f24-875a084a9869
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={678EADB9-1ACC-406C-A5FD-C8964694D
- CF1}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:e56d5d4e-5b6c-401e-838c-30b554933a47
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270125T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270125T100000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={43D9C46E-F0A9-42F8-A488-AC1A3C384EB8}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270125T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270125T100000
 SEQUENCE:119675213
 SUMMARY:Stakeholder Process Forum
-UID:11714bb8-2788-4758-9db0-a30d87b1c8ea
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={43D9C46E-F0A9-42F8-A488-AC1A3C384
- EB8}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:839609b0-a12c-4824-a1ff-9f3e60d05c55
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270125T170000
-DTSTAMP:20261206T144848Z
-DTSTART:20270125T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={3E6A3AC5-C000-44C8-A2BD-71946EA133E7}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270125T170000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270125T130000
 SEQUENCE:119558463
 SUMMARY:MC Information Webinar
-UID:512a3e9c-96e7-4618-b9dd-f2e904a7ac02
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={3E6A3AC5-C000-44C8-A2BD-71946EA13
- 3E7}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:4a3701de-e568-4eab-b269-e81fb135ce6d
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270126T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270126T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={6675DA06-19B0-4B78-9BC2-FB6E548FF5E4}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270126T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270126T090000
 SEQUENCE:119674572
 SUMMARY:Interconnection Process Subcommittee
-UID:32bcc6fb-b1f6-48bc-8ee0-4ab03238bba6
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={6675DA06-19B0-4B78-9BC2-FB6E548FF
- 5E4}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:b8d45ac7-3a96-4334-8d25-fb315da86cb6
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270126T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270126T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={6DA543BF-4DAC-47AC-8238-591914448DA1}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270126T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270126T130000
 SEQUENCE:119674661
 SUMMARY:Load Analysis Subcommittee
-UID:4231db37-61fa-42a8-8a88-7bf3e2e1478c
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={6DA543BF-4DAC-47AC-8238-591914448
- DA1}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:f6d39b5f-e387-47f6-b729-870ace68aeb2
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270128T110000
-DTSTAMP:20261206T144848Z
-DTSTART:20270128T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={734EB649-90BE-4E36-A19D-6241A32A93B5}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270128T110000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270128T090000
 SEQUENCE:119673491
 SUMMARY:System Operations Subcommittee
-UID:7d53bea7-01f9-4f95-95c6-0d845150c26a
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={734EB649-90BE-4E36-A19D-6241A32A9
- 3B5}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:aa7a14b4-5c73-4486-a069-c895601f6a3d
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270128T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270128T110000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={3A4E3CC2-7224-423C-B070-5EB2472AAB39}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270128T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270128T110000
 SEQUENCE:119673720
 SUMMARY:System Operations Subcommittee - Transmission
-UID:46ff5e5b-1918-4b58-9438-6431f584cc7e
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={3A4E3CC2-7224-423C-B070-5EB2472AA
- B39}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:a6025294-4ed7-4ecf-a9f9-5f9a24ef7483
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270128T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270128T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={A0B55A08-465C-4E13-A412-5A484A2D00F1}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270128T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270128T130000
 SEQUENCE:119673858
 SUMMARY:Distributed Resources Subcommittee
-UID:e9bf5636-90aa-4309-90ce-942ee3e8df68
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={A0B55A08-465C-4E13-A412-5A484A2D0
- 0F1}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:fe408ea5-f50c-42bc-9848-ff2d1ef0ffeb
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270128T150000
-DTSTAMP:20261206T144848Z
-DTSTART:20270128T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={1CED2B21-7407-41E3-B6FF-7E208A4DBB8B}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270128T150000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270128T130000
 SEQUENCE:119742682
 SUMMARY:eDART Forum
-UID:2a3d0609-ce56-4f41-b789-43916d888bb2
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={1CED2B21-7407-41E3-B6FF-7E208A4DB
- B8B}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:e21aae58-0ea9-41e8-be86-6780239fb83f
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270202T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270202T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={7F3C0604-2A5F-431B-AD3C-799CB44FD907}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270202T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270202T090000
 SEQUENCE:119743470
 SUMMARY:Planning Committee
-UID:b5a45682-a2ec-4677-9121-9af6046ee7fd
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={7F3C0604-2A5F-431B-AD3C-799CB44FD
- 907}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:691d4c06-a13d-4524-9641-a09ec15660e7
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270202T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270202T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={FBC6BB31-D239-4E01-A500-B5C9461179B8}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270202T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270202T130000
 SEQUENCE:119743470
 SUMMARY:Transmission Expansion Advisory Committee
-UID:d95ee91b-0741-4790-8195-e8f190693ac6
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={FBC6BB31-D239-4E01-A500-B5C946117
- 9B8}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:ada955e6-b4c2-4051-999c-aefe3f02b1a2
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270203T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270203T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={403C4C76-D65B-440D-9CA3-05A6F9E4B60E}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270203T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270203T090000
 SEQUENCE:119743469
 SUMMARY:Market Implementation Committee
-UID:f5d21af9-76c2-486a-b409-07f9f1312163
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={403C4C76-D65B-440D-9CA3-05A6F9E4B
- 60E}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:4ed409e3-1b1d-4939-9616-bd64bb141eb5
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270204T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270204T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={400438F2-3701-4BB4-8333-74127F54B733}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270204T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270204T090000
 SEQUENCE:119743468
 SUMMARY:Operating Committee
-UID:4df9032a-670d-41ee-84d8-4529175be144
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={400438F2-3701-4BB4-8333-74127F54B
- 733}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:82cfebc7-4487-4509-8b03-828b069d7c6c
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270204T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270204T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={CAEF3690-DF84-420B-AB42-3000634D9963}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270204T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270204T130000
 SEQUENCE:119743468
 SUMMARY:Risk Management Committee
-UID:244e8d67-91ca-48e3-8017-86b3d4ea13a4
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={CAEF3690-DF84-420B-AB42-3000634D9
- 963}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:2da54be0-cb32-4953-9b20-242c9dfe1c6d
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270205T110000
-DTSTAMP:20261206T144848Z
-DTSTART:20270205T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={A18A92D7-B410-4C5E-8865-0B16E8BAB772}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270205T110000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270205T090000
 SEQUENCE:119743468
 SUMMARY:Cost Development Subcommittee
-UID:c9fbbeee-f9d0-4367-9994-3989116b53e8
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={A18A92D7-B410-4C5E-8865-0B16E8BAB
- 772}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:65fb16c8-ae39-403b-b912-5689dfad790d
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270208T100000
-DTSTAMP:20261206T144848Z
-DTSTART:20270208T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={FA8C3D2A-CAC1-4614-AF9F-1785C56660DD}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270208T100000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270208T090000
 SEQUENCE:119743110
 SUMMARY:Reliability Standards & Compliance Subcommittee
-UID:b2190bb9-bc49-44c9-9bf6-76fd1db625aa
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={FA8C3D2A-CAC1-4614-AF9F-1785C5666
- 0DD}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:99ca1cfa-939a-4201-95b7-2a6d65b455fa
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270208T150000
-DTSTAMP:20261206T144848Z
-DTSTART:20270208T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={2B92692A-4733-4A28-AF46-CD41BF0EBDF1}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270208T150000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270208T130000
 SEQUENCE:119743467
 SUMMARY:Tech Change Forum
-UID:5db0c4cf-25a9-46af-bf26-6e861454a2f7
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={2B92692A-4733-4A28-AF46-CD41BF0EB
- DF1}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:d8d2e192-9ac2-4693-b160-27f1ec921466
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270209T100000
-DTSTAMP:20261206T144848Z
-DTSTART:20270209T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={3DE0957B-DABE-4414-A6B0-808AAE00BD9F}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270209T100000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270209T090000
 SEQUENCE:119743466
 SUMMARY:Dispatcher Training Subcommittee
-UID:bb4a1898-67ad-4772-a638-5adb50637b7c
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={3DE0957B-DABE-4414-A6B0-808AAE00B
- D9F}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:24680de1-01c4-48ec-8265-a3fcdf3798f7
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270209T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270209T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={E2B0E1D5-B3A4-4EB0-ABC4-8814715FA672}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270209T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270209T130000
 SEQUENCE:119680423
 SUMMARY:Modeling Users Forum
-UID:bf670b5d-b729-4867-8d43-1aa6f08cbb25
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={E2B0E1D5-B3A4-4EB0-ABC4-8814715FA
- 672}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:8d2172a5-205c-4c82-8ac9-9ff23ffe13b8
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270217T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270217T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={998C1521-4F03-4102-BC06-031DB613C9A2}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270217T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270217T090000
 SEQUENCE:119743463
 SUMMARY:Markets & Reliability Committee
-UID:733c60e8-a88f-42c4-95c3-9edcfed6f89e
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={998C1521-4F03-4102-BC06-031DB613C
- 9A2}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:7a5e9484-e796-4520-9478-33b5453b9f9f
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270217T170000
-DTSTAMP:20261206T144848Z
-DTSTART:20270217T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={71F1BD84-7006-4916-A66C-350ECFC398DD}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270217T170000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270217T130000
 SEQUENCE:119743464
 SUMMARY:Members Committee
-UID:69727701-86d8-4798-8c10-6a3932be7808
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={71F1BD84-7006-4916-A66C-350ECFC39
- 8DD}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:3c61c457-9546-40ea-a577-a937ca216b6c
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270219T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270219T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={7A5413F6-6C46-40EA-B50D-3F7B87EDEC7D}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270219T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270219T090000
 SEQUENCE:119743463
 SUMMARY:Subregional RTEP Committee - Mid-Atlantic
-UID:e48731f3-ab49-4e27-b6aa-a909f6c6ca36
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={7A5413F6-6C46-40EA-B50D-3F7B87EDE
- C7D}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:cb7037bf-6cb1-49ee-89f1-be554d8902e1
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270219T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270219T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={04C65926-117C-44E5-8FF1-7F21006B864A}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270219T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270219T090000
 SEQUENCE:119743462
 SUMMARY:Subregional RTEP Committee - Southern
-UID:9ea5b9ff-5fdf-4a02-ae9d-f3aba01b6da2
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={04C65926-117C-44E5-8FF1-7F21006B8
- 64A}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:3d9df541-f6b2-481a-b55c-613ea51e8c17
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270219T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270219T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={F778B5E1-8355-49C8-9AB4-C3FE72E784F5}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270219T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270219T130000
 SEQUENCE:119743462
 SUMMARY:Subregional RTEP Committee - Western
-UID:547fa14c-7e66-406b-b254-c1f2fbf2aefa
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={F778B5E1-8355-49C8-9AB4-C3FE72E78
- 4F5}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:e3e1ec1a-99b6-4b75-8bcc-7c60abd639ab
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270222T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270222T100000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={B02338C8-2278-41E8-BE2F-7234C18B248B}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270222T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270222T100000
 SEQUENCE:119743461
 SUMMARY:Stakeholder Process Forum
-UID:ea49b5f7-9f2a-4bf3-bc82-c2bb5a303142
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={B02338C8-2278-41E8-BE2F-7234C18B2
- 48B}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:e4de4cce-d871-4ce9-adce-4ab12f427117
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270222T170000
-DTSTAMP:20261206T144848Z
-DTSTART:20270222T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={BE94D5C3-7957-4B94-AB4E-055E4DED91EB}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270222T170000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270222T130000
 SEQUENCE:119743462
 SUMMARY:MC Webinar
-UID:fe3157f9-5167-49b3-8fb4-1cf5c1579ed7
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={BE94D5C3-7957-4B94-AB4E-055E4DED9
- 1EB}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:6125b885-2abf-4ab1-aea0-62773024b98e
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270223T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270223T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={5FF08573-2DB9-4918-9D7E-053005E27CDE}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270223T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270223T090000
 SEQUENCE:119743460
 SUMMARY:Interconnection Process Subcommittee
-UID:4a122f80-37a4-42c7-98ef-387442e70bda
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={5FF08573-2DB9-4918-9D7E-053005E27
- CDE}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:ed53a525-fecc-4cb9-a981-203c75473cc0
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270225T110000
-DTSTAMP:20261206T144848Z
-DTSTART:20270225T090000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={D2B09186-0EDA-43BC-BB0F-65D1F1361D89}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270225T110000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270225T090000
 SEQUENCE:119743459
 SUMMARY:System Operations Subcommittee
-UID:0ed82136-38c8-4ecf-bebe-70584914b438
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={D2B09186-0EDA-43BC-BB0F-65D1F1361
- D89}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:7a5ba701-cfce-41d9-a1b0-d477e9ec69a9
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270225T120000
-DTSTAMP:20261206T144848Z
-DTSTART:20270225T110000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={E057D469-99B1-4C8F-AD91-70C22574428A}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270225T120000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270225T110000
 SEQUENCE:119743459
 SUMMARY:System Operations Subcommittee - Transmission
-UID:cb522799-b4c7-4202-baad-f7eb21447c14
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={E057D469-99B1-4C8F-AD91-70C225744
- 28A}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:4eb7e322-fe10-49fa-b7e0-1d16ccb653cc
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20270225T160000
-DTSTAMP:20261206T144848Z
-DTSTART:20270225T130000
+DESCRIPTION:DESCRIPTION:\nMeeting Details: http://pjm.com/forms/registratio
+ n/Meeting%20
+ Registration.aspx?ID={AA7EE1C5-92DC-402F-A804-BADC072E7589}
+ \n\nTo register
+  for this meeting\, visit the Meeting Center http://pjm.
+ com/committees-and
+ -groups/meeting-center.aspx
+
+DTEND;TZID=America/New_York:20270225T160000
+DTSTAMP:20261207T184525Z
+DTSTART;TZID=America/New_York:20270225T130000
 SEQUENCE:119743460
 SUMMARY:Distributed Resources Subcommittee
-UID:a1822e48-b3da-4afd-a71c-a2b99c53d1a0
-X-ALT-DESC;FMTTYPE=text/html:\n<BR><a href='https://www.pjm.com//forms/regi
- stration/Meeting%20Registration.aspx?ID={AA7EE1C5-92DC-402F-A804-BADC072E7
- 589}'>Meeting Details</a><BR><BR>To register for this meeting\, visit the 
- <a href='https://www.pjm.com//committees-and-groups/meeting-center.aspx'>M
- eeting Center</a>
+UID:03f1ec1c-545e-4736-a5bc-1b7a991ee636
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Course Description: This course focuses on the detail of creati
- ng demand resource load management registrations along with the practical 
- procedure using DR Hub.\nRegistration URL: https://pjmexternal.webex.com/w
- eblink/register/r7ef0c4ee1aa7f9b41fd1779570500f20\n
-DTEND:20261208T235959
-DTSTAMP:20261206T144848Z
+DESCRIPTION:This course focuses on the detail of creating demand resource l
+ oad management registrations along with the practical procedure using DR H
+ ub.
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261207T184535Z
 DTSTART;VALUE=DATE:20261208
-LOCATION:Virtual
+LOCATION:12/8/2026
 SEQUENCE:119276950
 SUMMARY:Demand Response Load Management Registrations
-UID:2e098d66-d9fe-42cc-a727-77f245cb3de7
+UID:174f7817-ce53-40b6-830a-53a49bea6bf6
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Course Description: PJM 101: The Basics is an overview course i
- ntroducing participants to PJM's markets and operations models.\nRegistrat
- ion URL: https://www4.virtualtrainingassistant.com/PJM/LearnerConnection/S
- ecurity/Logon.aspx?StartPage=ClassDesc&Continue=cCrseSearch&CrseSite=01&Ar
- ea=NNA&Subj=PJM&Crse=101&SessNo=1&SessDate=20261208&ClassSite=01\n
-DTEND:20261208T235959
-DTSTAMP:20261206T144848Z
+DESCRIPTION:PJM 101: The Basics is an overview course introducing participa
+ nts to PJM's markets and operations models.
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261207T184535Z
 DTSTART;VALUE=DATE:20261208
-LOCATION:Audubon\, PA
+LOCATION:12/8/2026
 SEQUENCE:119276930
 SUMMARY:PJM 101: The Basics
-UID:bc4e315e-59d1-4eef-ba93-4103eb00e649
+UID:32c36cc7-a675-4f52-9cac-fc21b9026ae7
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Course Description: This course will identify the conditions wh
- ich trigger a Performance Assessment Interval and the determination of non
- -performance and bonus performance assessments.\nRegistration URL: https:/
- /www4.virtualtrainingassistant.com/PJM/LearnerConnection/Security/Logon.as
- px?StartPage=ClassDesc&Continue=cCrseSearch&CrseSite=01&Area=PJM&Subj=VTS&
- Crse=M20&SessNo=1&SessDate=20261209&ClassSite=01\n
-DTEND:20261209T235959
-DTSTAMP:20261206T144848Z
+DESCRIPTION:This course will identify the conditions which trigger a Perfor
+ mance Assessment Interval and the determination of non-performance and bon
+ us performance assessments.
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261207T184535Z
 DTSTART;VALUE=DATE:20261209
-LOCATION:Virtual
+LOCATION:12/9/2026
 SEQUENCE:119276958
 SUMMARY:Performance Assessment Intervals
-UID:c772ff5b-13e4-4292-bef1-98fc8e13b41c
+UID:57fb5425-e75b-4dcc-ba00-2e2419a76edb
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Course Description: This program is a comprehensive training pr
- ogram for a Generation Dispatcher.  \nRegistration URL: https://www4.virtu
- altrainingassistant.com/PJM/LearnerConnection/Security/Logon.aspx?StartPag
- e=ClassDesc&Continue=cCrseSearch&CrseSite=01&Area=PJM&Subj=GOF&Crse=R1&Ses
- sNo=1&SessDate=20270111&ClassSite=01\n
-DTEND:20270115T235959
-DTSTAMP:20261206T144848Z
+DESCRIPTION:This program is a comprehensive training program for a Generati
+ on Dispatcher.  
+DTEND;VALUE=DATE:20270115
+DTSTAMP:20261207T184535Z
 DTSTART;VALUE=DATE:20270111
-LOCATION:Audubon\, PA
+LOCATION:1/15/2027
 SEQUENCE:119676458
 SUMMARY:Generation Initial Training Program
-UID:c4b8799e-5a4f-4761-bb07-76319db22fac
+UID:ecf89f74-5c53-4dd7-af0c-28c15959ae15
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Course Description: This Program may be completed In-Person wit
- h self-study or Online using the PJM Learning Management System (LMS).\nRe
- gistration URL: https://www4.virtualtrainingassistant.com/PJM/LearnerConne
- ction/Security/Logon.aspx?StartPage=ClassDesc&Continue=cCrseSearch&CrseSit
- e=01&Area=PJM&Subj=FTO&Crse=R1&SessNo=1&SessDate=20270111&ClassSite=01\n
-DTEND:20270115T235959
-DTSTAMP:20261206T144848Z
+DESCRIPTION:This Program may be completed In-Person with self-study or Onli
+ ne using the PJM Learning Management System (LMS).
+DTEND;VALUE=DATE:20270115
+DTSTAMP:20261207T184535Z
 DTSTART;VALUE=DATE:20270111
-LOCATION:Audubon\, PA
+LOCATION:1/15/2027
 SEQUENCE:119676455
 SUMMARY:Transmission Initial Training Program (ITP)
-UID:5d911fcf-0ad9-4086-992c-8ebeca4f2ee8
+UID:d2c4d0aa-fefd-4776-b237-b65380a8dbbd
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Course Description: This session covers the basic characteristi
- cs of ARRs and FTRs\, including simultaneous feasibility\, and Settlements
- .\nRegistration URL: https://www4.virtualtrainingassistant.com/PJM/Learner
- Connection/Security/Logon.aspx?StartPage=ClassDesc&Continue=cCrseSearch&Cr
- seSite=01&Area=PJM&Subj=VTS&Crse=M06&SessNo=1&SessDate=20270120&ClassSite=
- 01\n
-DTEND:20270120T235959
-DTSTAMP:20261206T144848Z
+DESCRIPTION:This session covers the basic characteristics of ARRs and FTRs\
+ , including simultaneous feasibility\, and Settlements.
+DTEND;VALUE=DATE:20270120
+DTSTAMP:20261207T184535Z
 DTSTART;VALUE=DATE:20270120
-LOCATION:Virtual
+LOCATION:1/20/2027
 SEQUENCE:119678861
 SUMMARY:ARR/FTR Basics
-UID:ef0484b7-2c7b-4ed2-83c8-8486c8cda4e8
+UID:80f2706e-fd75-4254-982d-c7ee4f96e93a
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Course Description: This topic provides a more detailed descrip
- tion of the FTR auction & ARR allocation process than the ARR/FTR Basics c
- ourse.\nRegistration URL: https://www4.virtualtrainingassistant.com/PJM/Le
- arnerConnection/Security/Logon.aspx?StartPage=ClassDesc&Continue=cCrseSear
- ch&CrseSite=01&Area=PJM&Subj=VTS&Crse=M16&SessNo=1&SessDate=20270121&Class
- Site=01\n
-DTEND:20270121T235959
-DTSTAMP:20261206T144848Z
+DESCRIPTION:This topic provides a more detailed description of the FTR auct
+ ion & ARR allocation process than the ARR/FTR Basics course.
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261207T184535Z
 DTSTART;VALUE=DATE:20270121
-LOCATION:Virtual
+LOCATION:1/21/2027
 SEQUENCE:119678871
 SUMMARY:ARR/FTR Advanced
-UID:6812037c-03f4-467d-9dbc-6818dccd0616
+UID:35fb43d8-5ab4-42e9-b24c-6cdc8d713dd7
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:During the EMS model build various transmission and generation 
  changes (additions/removals) are made in both the operations and markets m
  odels.
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261206T144848Z
+DTSTAMP:20261207T184531Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:115607731
 SUMMARY:EMS Model Build
-UID:2ea4a696-6adc-47f7-86c4-ebe2eeebaa10
+UID:8de36f48-af94-4d35-ad9f-ac8947fbb4b3
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261201
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261201
 SEQUENCE:118849615
 SUMMARY:11/18 MTD Weekly Bill Customer Payment by 12PM
-UID:79a82338-bbc2-4cb0-9d4f-be89ffbcee8d
+UID:08fe0abd-d30e-493a-a26f-1855cf5c2302
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261201
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261201
 SEQUENCE:118849617
 SUMMARY:Weekly 11/25 MTD Weekly Bill Issued by 5PM
-UID:c4656b24-1586-4e98-b665-d11eb231c41f
+UID:5e7f9b27-dd49-4e2d-8be0-18c87eb921e9
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261202
 SEQUENCE:118849626
 SUMMARY:11/18 MTD Weekly PJM Payment by 5PM
-UID:d60a0365-1680-44ce-b882-51bb648d1a9c
+UID:373dbe62-1ace-41e0-8d54-15fa44671bbe
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261204
 SEQUENCE:118849632
 SUMMARY:11/25 MTD Weekly Bill Customer Payment by 12PM
-UID:5c5a0e12-b169-49c9-b888-ed199851e778
+UID:51e28e5e-23d1-4721-8cdf-ee533858d311
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261207
 SEQUENCE:118849634
 SUMMARY:11/25 MTD Weekly PJM Payment by 5PM
-UID:146455c7-e7c1-4be1-bdd7-cdcff3fdf0be
+UID:db4c2021-6021-4133-8dcc-e1ca9763ef0b
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261207
 SEQUENCE:118849635
 SUMMARY:November MTD Monthly Bill Issued by 5PM
-UID:e8626a26-0cd4-4a6f-91e4-c4101ec85bdc
+UID:63db1a2f-5209-4d21-abb4-2c8d03aa576a
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:118849639
 SUMMARY:12/2 MTD Weekly Bill Issued by 5PM
-UID:89d7843f-f36b-44d0-9561-d5f9b7c49807
+UID:dfdede5c-806b-4529-bf57-d3d3aa2cf296
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261211
 SEQUENCE:118849642
 SUMMARY:Weekly 12/2 & Monthly November Customer Payment Due by 12PM
-UID:9fe2afe0-fd30-4d13-92de-b3cfb888a8d1
+UID:ef672156-9f58-44bf-8b83-3470269bdad3
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261214
 SEQUENCE:118849646
 SUMMARY:Weekly 12/2 & Monthly November PJM Payment Due by 5PM
-UID:7c5ebdb9-2db8-4a57-8b0b-b439951128ae
+UID:32c051b7-b36b-4933-befb-755043400fce
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:118849648
 SUMMARY:12/9 MTD Weekly Bill Issued by 5PM
-UID:a2da1446-02d0-4a3f-be54-609bc8488ceb
+UID:1917fc72-c74f-48b3-a097-232d985305be
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261218
 SEQUENCE:118849650
 SUMMARY:12/9 MTD Weekly Bill Customer Payment by 12PM
-UID:efdba0c6-14ed-43c2-9d2c-20ada51af670
+UID:55b7bb1e-2b8e-46fc-aa35-9512f3dc0d96
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261221
 SEQUENCE:118849653
 SUMMARY:12/9 MTD Weekly PJM Payment by 5PM
-UID:4b5efc59-6b84-4f6b-a99c-132b7a047e42
+UID:bc431c24-7076-4317-9e3f-d8e68d60cb7f
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261222
 SEQUENCE:118849654
 SUMMARY:12/16 MTD Weekly Bill Issued by 5PM
-UID:8f329c3f-bb41-4f80-a287-7fa3892049c3
+UID:dde3d675-ff7b-4a45-b814-7c6bd998aec6
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261228
 SEQUENCE:118849658
 SUMMARY:12/16 MTD Weekly Bill Customer Payment by 12PM
-UID:3212afa2-5ff0-495c-837e-39b2bceb7a36
+UID:d2545161-bbf7-4131-b876-82175689692f
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:118849661
 SUMMARY:12/16 MTD Weekly PJM Payment by 5PM
-UID:ed2d8839-2df5-44d9-9def-eb86698c636b
+UID:e915eebd-3357-4bab-b68c-3ee02157cbf1
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261206T144850Z
+DTSTAMP:20261207T184548Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:118849662
 SUMMARY:12/23 MTD Weekly Bill Issued by 5PM
-UID:123a7e70-a553-4fc3-9635-748d1e4e2755
+UID:382c0e9a-1d72-42f3-96ce-f56d65a0c726
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:* Round 5 of the 27/30 long term FTR auction will be conducted 
  in March 2027 and included in the 2027 market schedule.
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261202
 SEQUENCE:119426473
 SUMMARY:27/30 Long Term Auction - YR1/Round 4 - Closing Day*
-UID:abe11d27-eed0-4194-9505-5a525aab6971
+UID:da01f868-11f8-4646-a99f-39974cd7abbd
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:* Round 5 of the 27/30 long term FTR auction will be conducted 
  in March 2027 and included in the 2027 market schedule.
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261202
 SEQUENCE:119426474
 SUMMARY:27/30 Long Term Auction - YR2/Round 4 - Closing Day*
-UID:b304d4db-5dec-4f22-9b66-938b07d1d315
+UID:99cb27dd-c258-4a65-9ed9-ba5e9561e4bb
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:* Round 5 of the 27/30 long term FTR auction will be conducted 
  in March 2027 and included in the 2027 market schedule.
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261202
 SEQUENCE:119426474
 SUMMARY:27/30 Long Term Auction - YR3/Round 4 - Closing Day*
-UID:f69b36e5-f480-4bd6-b8d5-5ba9a7d69977
+UID:71cc1d4b-24ad-464e-ae91-7333772381ed
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:* Round 5 of the 27/30 long term FTR auction will be conducted 
  in March 2027 and included in the 2027 market schedule.
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:119426475
 SUMMARY:27/30 Long Term Auction - YR3/Round 4 - Posting Day*
-UID:5f561e50-eae3-49c6-b6b8-23c8c551bc9c
+UID:76045bbd-a17b-436d-ae8e-c00946d38584
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:* Round 5 of the 27/30 long term FTR auction will be conducted 
  in March 2027 and included in the 2027 market schedule.
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:119426474
 SUMMARY:27/30 Long Term Auction - YR1/Round 4 - Posting Day*
-UID:57c67d1e-a05b-43ec-bd5d-3887ebacec2e
+UID:41318c8b-5fc7-4de4-9935-0f1f1545f216
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:* Round 5 of the 27/30 long term FTR auction will be conducted 
  in March 2027 and included in the 2027 market schedule.
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:119426475
 SUMMARY:27/30 Long Term Auction - YR2/Round 4 - Posting Day*
-UID:8e716080-0846-4a3c-afb0-eda2bf5af5e2
+UID:1efcfbd1-e3c8-49a3-946f-8c2e548276a3
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261211
 SEQUENCE:119426475
 SUMMARY:Jan 2027 Auction - Apr/Round 1 - Opening Day
-UID:703563be-57a6-44d8-8b02-11286d9df7b9
+UID:19284d5a-de22-46d4-a4c8-7d109e78db95
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261211
 SEQUENCE:119426475
 SUMMARY:Jan 2027 Auction - Feb/Round 1 - Opening Day
-UID:ec47472f-ee96-410a-911c-40f2e9c76dc6
+UID:1ec2608d-9f66-4227-88c1-a930a3bbc11b
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261211
 SEQUENCE:119426476
 SUMMARY:Jan 2027 Auction - Jan/Round 1 - Opening Day
-UID:cd712e5e-e2e1-4b4d-aa26-4b37473b98e0
+UID:de710660-d472-493d-b4db-c6fa176748ae
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261211
 SEQUENCE:119426476
 SUMMARY:Jan 2027 Auction - Mar/Round 1 - Opening Day
-UID:d67b77eb-3872-44de-9a6c-e64fc0244877
+UID:4ef3b57e-6e82-424a-8f08-36264cebe16c
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261211
 SEQUENCE:119426476
 SUMMARY:Jan 2027 Auction - May/Round 1 - Opening Day
-UID:6de69e69-42e1-4fb6-b0e3-ec6f00a1686a
+UID:743135eb-81d2-40e3-afc6-2e5bca3443ea
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:119426477
 SUMMARY:Jan 2027 Auction - Mar/Round 1 - Closing Day
-UID:d7ebe18d-0d99-4893-8833-8c0fd5dff61d
+UID:c16925e8-718b-46f0-b2a9-189a90ae185d
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:119426478
 SUMMARY:Jan 2027 Auction - May/Round 1 - Closing Day
-UID:8d2908c8-d314-413c-b21a-ee77409c9a34
+UID:7687b741-2d71-4afc-a8eb-e3631c77608f
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:119426477
 SUMMARY:Jan 2027 Auction - Feb/Round 1 - Closing Day
-UID:450d0412-26b7-439d-bd95-4c85115527b3
+UID:dce551d3-6332-417f-a1f5-8233ca07793b
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:119426477
 SUMMARY:Jan 2027 Auction - Apr/Round 1 - Closing Day
-UID:33a1cfe1-9278-47d3-9a43-d4bc98daf50f
+UID:d0705e5f-4425-4284-9894-0849307fa209
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:119426477
 SUMMARY:Jan 2027 Auction - Jan/Round 1 - Closing Day
-UID:17da7d2a-62b6-4a0f-bdc0-393a492d1061
+UID:870c5f44-78ff-4968-b8ca-3cf117f6c3ac
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261222
 SEQUENCE:119426478
 SUMMARY:Jan 2027 Auction - Apr/Round 1 - Posting Day
-UID:cf0c8ef1-08bf-40ee-830b-b07afc2f23dd
+UID:1ba7bb87-5e0d-4423-86e0-b3cc8a05080a
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261222
 SEQUENCE:119426479
 SUMMARY:Jan 2027 Auction - Feb/Round 1 - Posting Day
-UID:919a3d34-cbe9-47e6-82bc-ff0bf6b6a4c5
+UID:647f5a80-be64-4de7-a8da-7f555de624d3
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261222
 SEQUENCE:119426479
 SUMMARY:Jan 2027 Auction - Jan/Round 1 - Posting Day
-UID:d401f417-4e28-42cc-bad0-a926d6967fff
+UID:14653351-2b8e-4942-8d93-d77d1f0452c6
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261222
 SEQUENCE:119426479
 SUMMARY:Jan 2027 Auction - Mar/Round 1 - Posting Day
-UID:3adbec78-2213-4a93-ade9-fb70b3382dbf
+UID:5debe2f1-e451-4ee5-8af5-9e40eb787029
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20261222
 SEQUENCE:119426479
 SUMMARY:Jan 2027 Auction - May/Round 1 - Posting Day
-UID:c996730f-c6ef-48dd-a20e-585eb6b8d9c6
+UID:6660b9d1-88c8-4d67-9adc-5a99bec8d0f6
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270114
 SEQUENCE:119599798
 SUMMARY:Feb 2027 Auction - May/Round 1 - Opening Day
-UID:915928dc-b52b-4f8d-864e-0aef27530848
+UID:f7602f09-efc1-4fee-9e24-a79467255e15
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270114
 SEQUENCE:119599796
 SUMMARY:Feb 2027 Auction - Apr/Round 1 - Opening Day
-UID:8a45a1b0-7881-4a79-9b87-bf0c52494d02
+UID:10fb9ae8-1b07-4818-955e-e4b17eab6002
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270114
 SEQUENCE:119599792
 SUMMARY:Feb 2027 Auction - Feb/Round 1 - Opening Day
-UID:9168f19c-1a15-47b0-bb7f-63f1196f9e9c
+UID:f15ae7cd-5af6-4925-8b5e-28060406f000
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270114
 SEQUENCE:119599794
 SUMMARY:Feb 2027 Auction - Mar/Round 1 - Opening Day
-UID:f82ec422-cb5b-4f9f-a2f4-f3cda9062562
+UID:a5d1af4c-48c3-4a3c-ada2-0524aab77102
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270119
 SEQUENCE:119599807
 SUMMARY:Feb 2027 Auction - Mar/Round 1 - Closing Day
-UID:80386d7c-2c76-481b-8442-0a9167ae6d27
+UID:205a1bb4-51df-4a7d-b804-6d06379aeea5
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270119
 SEQUENCE:119599808
 SUMMARY:Feb 2027 Auction - May/Round 1 - Closing Day
-UID:3790393d-b078-4ee4-bec9-d5914c4f9e10
+UID:a9082954-b2c1-48a0-af1d-66aaa2ac0627
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270119
 SEQUENCE:119599802
 SUMMARY:Feb 2027 Auction - Apr/Round 1 - Closing Day
-UID:f5c0cc34-691f-41ca-94b2-fa855d08f051
+UID:c9d07f80-cc18-488e-b5ff-db6491a27f3e
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270119
 SEQUENCE:119599803
 SUMMARY:Feb 2027 Auction - Feb/Round 1 - Closing Day
-UID:209dc657-6f81-4c84-9930-28944528461a
+UID:c9aeebaf-5d53-4af8-abd0-b4849164f03b
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270126
 SEQUENCE:119599812
 SUMMARY:Feb 2027 Auction - Feb/Round 1 - Posting Day
-UID:c5c49658-723f-4904-8dc0-d386a50f5dc5
+UID:2c5975de-923b-4432-b9c4-56b44948822b
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270126
 SEQUENCE:119599813
 SUMMARY:Feb 2027 Auction - Mar/Round 1 - Posting Day
-UID:5b113b15-3ccf-4196-b5f9-2b214db68b7c
+UID:44d02c8b-a460-4e83-874c-083101bd9123
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270126
 SEQUENCE:119599811
 SUMMARY:Feb 2027 Auction - Apr/Round 1 - Posting Day
-UID:08daec0a-e0c3-449e-8f2a-db4112ce1517
+UID:9a13b301-09d0-425b-af1c-a6c50cef0a1a
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184601Z
 DTSTART;VALUE=DATE:20270126
 SEQUENCE:119599814
 SUMMARY:Feb 2027 Auction - May/Round 1 - Posting Day
-UID:5756d9dd-a242-4569-bd6b-d13aabbbfc73
+UID:fc27fa45-fcc9-4d0b-beeb-83e8fb14d0c2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184602Z
 DTSTART;VALUE=DATE:20261225
 SEQUENCE:117478901
 SUMMARY:December 25\, 2026 - PJM Holiday
-UID:1e8402bb-c53a-44a2-9cfa-faeb11ee774d
+UID:b03e381f-1f68-49d7-87a2-b89ab98bdfef
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184602Z
 DTSTART;VALUE=DATE:20270101
 SEQUENCE:119558963
 SUMMARY:January 1\, 2027 – PJM Holiday
-UID:9b7ce79b-0d45-400b-a985-b85bacb56204
+UID:51560cdc-e82d-4223-af9c-b68ccd78c0f3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184602Z
 DTSTART;VALUE=DATE:20270118
 SEQUENCE:119558956
 SUMMARY:January 18\, 2027 – PJM Holiday
-UID:a42d108f-898f-49fc-a55a-c792c617ee3b
+UID:78852417-3471-44da-8fe6-13b55e05f908
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T144853Z
+DTSTAMP:20261207T184602Z
 DTSTART;VALUE=DATE:20270215
 SEQUENCE:119558958
 SUMMARY:February 15\, 2027 – PJM Holiday
-UID:b159e348-13b7-4dee-a7f0-527b5d32c355
+UID:29636182-c7cb-436a-88a3-3ec8590f7093
 END:VEVENT
 END:VCALENDAR
